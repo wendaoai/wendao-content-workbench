@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 2,
+  "product": "wendao-ai",
+  "channel": "stable",
+  "version": "0.0.244",
+  "publishedAt": "2026-12-02T01:35:53Z",
+  "releaseNotes": [
+    "优化：创作助手支持随消息提交附件、查看排队消息，并可在技能库中分组查找技能。暂停的新手练习可从工作台首页继续。"
+  ],
+  "policy": {
+    "minimumSupportedVersion": "",
+    "allowSkip": true,
+    "remindAfterHours": 24,
+    "reason": ""
+  },
+  "supportedPlatforms": [
+    "macos/amd64",
+    "macos/arm64",
+    "windows/amd64",
+    "windows/arm64"
+  ],
+  "packages": {
+    "macos/arm64": {
+      "format": "dmg",
+      "fileName": "ContentWorkbench-v0.0.244-mac-arm64.dmg",
+      "url": "https://gitcode.com/wendao-ai/wendao-ai-updates/releases/download/v0.0.244/ContentWorkbench-v0.0.244-mac-arm64.dmg",
+      "size": 36008986,
+      "sha256": "e414f5c1c1511ed7f5d4a050307357dc74b3136c7e924ab434daaca4f51155e3"
+    },
+    "macos/amd64": {
+      "format": "dmg",
+      "fileName": "ContentWorkbench-v0.0.244-mac-x64.dmg",
+      "url": "https://gitcode.com/wendao-ai/wendao-ai-updates/releases/download/v0.0.244/ContentWorkbench-v0.0.244-mac-x64.dmg",
+      "size": 40654430,
+      "sha256": "a81afcc1d9d3839f78d552a07861e306c9c36c15bcbeae858628df145db091b5"
+    },
+    "windows/amd64": {
+      "format": "zip",
+      "fileName": "ContentWorkbench-v0.0.244-win-x64.zip",
+      "url": "https://gitcode.com/wendao-ai/wendao-ai-updates/releases/download/v0.0.244/ContentWorkbench-v0.0.244-win-x64.zip",
+      "size": 49242351,
+      "sha256": "07c2c45664f9ced221bd3ea16aea1e94adb8f51b72b0c38c23d376af747e5c60"
+    },
+    "windows/arm64": {
+      "format": "zip",
+      "fileName": "ContentWorkbench-v0.0.244-win-arm64.zip",
+      "url": "https://gitcode.com/wendao-ai/wendao-ai-updates/releases/download/v0.0.244/ContentWorkbench-v0.0.244-win-arm64.zip",
+      "size": 45680247,
+      "sha256": "84bdf364ce2133104285fd8a0207df423f055447c1352fb79aee85b8f18c2bfc"
+    }
+  },
+  "browserExtensions": {
+    "version": "0.1.9",
+    "minimumChromiumVersion": "116",
+    "packages": {
+      "chrome": {
+        "fileName": "wendao-ai-browser-ext-v0.1.9-chrome.zip",
+        "url": "https://gitcode.com/wendao-ai/wendao-ai-updates/releases/download/browser-extension-v0.1.9/wendao-ai-browser-ext-v0.1.9-chrome.zip",
+        "size": 572056,
+        "sha256": "ea22bc5819c7fef4336502de353eda01c8bf218f769e8670824c9121c58f48de"
+      },
+      "edge": {
+        "fileName": "wendao-ai-browser-ext-v0.1.9-edge.zip",
+        "url": "https://gitcode.com/wendao-ai/wendao-ai-updates/releases/download/browser-extension-v0.1.9/wendao-ai-browser-ext-v0.1.9-edge.zip",
+        "size": 572056,
+        "sha256": "ea22bc5819c7fef4336502de353eda01c8bf218f769e8670824c9121c58f48de"
+      }
+    }
+  }
+}

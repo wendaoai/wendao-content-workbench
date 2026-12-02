@@ -2,39 +2,10 @@
   "schemaVersion": 2,
   "product": "wendao-ai",
   "channel": "stable",
-  "version": "0.0.243",
-  "publishedAt": "2026-12-01T13:39:03Z",
+  "version": "0.0.244",
+  "publishedAt": "2026-12-02T01:35:53Z",
   "releaseNotes": [
-    "新增：使用统计新增草稿推送账号名单，可按公众号查看提交次数、成功次数和最近结果，并按备注或 AppID 尾号搜索。",
-    "新增：公众号封面新增技能选择，内置 Mondo 并支持导入本地技能；由技能决定视觉风格，保留原模板设置及生成任务恢复。",
-    "新增：参考作品提炼的模板可在创作首页选用，历史模板迁入个人模板并保留稿件生成时的版本。",
-    "新增：参考视频可带入新建或已有视频项目，沿用切点和转写，编辑逐镜脚本后生成时间轴。",
-    "新增：小助手共用问题卡，支持选择或输入答案后继续原任务。对话显示工具调用批次和实际耗时，图片与排版任务在原卡片更新状态。",
-    "新增：小助手支持从快捷项起草小红书任务、用 @ 选技能、查看执行进度并打开生成的稿件和配图。内容、标题和选题助手统一输入区样式。",
-    "新增：工作台和无限画布顶栏新增「换主题」入口，可在精简后的外观弹框中预览并应用主题、吉祥物和启动动画。",
-    "新增：文章审稿可选择内置技能或自建技能，并分别设置审读、质询、回应和主编裁决所用的技能。",
-    "新增：新增 NewsBing 资讯插件，支持授权后浏览文章、事件和日报，并通过紧凑热榜和阅读弹框查看热点。内置页面复用狐文主题和选题助手，支持将资讯保存到我的选题。",
-    "新增：新增知识库和参考库，支持采集、检索和引用本地资料。微信公众号文章可以在右侧阅读抽屉中按原排版阅读，支持暗黑模式、纯文本切换和附件预览。",
-    "新增：新增系列后台任务页。系列自动准备选题默认关闭，升级时保留历史结果。开启后可在后台任务页查看进度和失败原因，支持放大查看原始报错，自动任务不再弹出全局提醒。",
-    "新增：稿件的精简图文新增小红书笔记计划，可先编辑逐页大纲，再试做封面或指定页，也可直接制作整套。",
-    "新增：评论洞察和作品拆解支持逐条保存选题，并在开始写作时保留切入角度和原文引用。",
-    "新增：资料库支持查看 PDF 索引失败的页面、单页重试，以及查看扫描页的视觉证据。",
-    "优化：使用统计优化概览、完整周设备对比和会话明细，明确窗口前台与启动后经过时长，并保留草稿推送账号入口。",
-    "优化：小红书全文转图可用图片模型设计封面和内页，保留可编辑的文字和原图，并改善章节分页。",
-    "优化：小红书长文排版插件接入分页与自由排版工作室。插件导出在下载中心保留记录，取消或保存失败后可重新另存。",
-    "优化：统一对话助手的思考过程和最新消息按钮。上翻时可从输入区上方回到最新消息，到底后按钮自动隐藏。标题助手可从对话中的候选摘要跳到右侧对应轮次。",
-    "优化：问题卡集中展示选项与确认操作。连续回答保留原任务的图片和工具结果，影音及提示词助手支持失败后继续回答，内容助手在对话生成期间就能显示图片和排版任务卡。",
-    "修复：修复 NewsBing 资讯插件在不同面板间复用授权状态和阅读缓存的问题。",
-    "修复：修复内容检测状态刷新和历史改稿重试。批量润色遇到选区冲突时保留勾选，实时连接中断后仍可查看后台任务结果并采用候选稿。",
-    "修复：修复升级后，资料库全文索引会阻止资源库清理和资源包恢复的问题。",
-    "修复：修复小红书策划因字号、间距或背景参数类型不匹配而反复失败的问题，支持局部修复错误字段，并改善单页设计与坐标数据的兼容解析。",
-    "修复：修复提示词和助手输入框用输入法确认候选词时误提交，以及长按回车重复触发提交的问题。",
-    "修复：修复正式版文章检测的润色技能选择与历史设置仍可查看内置审稿规则的问题，技能选择和执行继续可用。",
-    "修复：模型调用统计排除参考图上传和任务轮询，并保留客户端重连前已上报的活跃与模型用量明细。",
-    "修复：正式版在创作设置、任务历史和数据导出中隐藏内置系统提示词与完整模型请求，保留个人创作要求和模板。修复带全文检索索引的本地数据库备份恢复失败。",
-    "修复：资讯分类优先依据文章标题和简介，低置信度复核可自动重试，后台可查看兜底原因并重新分类历史条目。",
-    "修复：重做新手引导的欢迎气泡、步骤定位和弹框内提示，修复中英文界面目标错位，以及创建资料库或保存选题后引导进度未更新的问题。",
-    "修复：重新排版标题执行日志，直接显示候选标题和失败原因，并调整深浅主题的失败标签配色。正式版过滤模型服务报错中可能回显的完整请求。"
+    "优化：创作助手支持随消息提交附件、查看排队消息，并可在技能库中分组查找技能。暂停的新手练习可从工作台首页继续。"
   ],
   "policy": {
     "minimumSupportedVersion": "",
@@ -51,31 +22,31 @@
   "packages": {
     "macos/arm64": {
       "format": "dmg",
-      "fileName": "ContentWorkbench-v0.0.243-mac-arm64.dmg",
-      "url": "https://gitcode.com/wendao-ai/wendao-ai-updates/releases/download/v0.0.243/ContentWorkbench-v0.0.243-mac-arm64.dmg",
-      "size": 35982415,
-      "sha256": "3221fa3aee4ef76f8dea697030b6d4ef0fccf2f3a4661e287bb6df6155b8b5e5"
+      "fileName": "ContentWorkbench-v0.0.244-mac-arm64.dmg",
+      "url": "https://gitcode.com/wendao-ai/wendao-ai-updates/releases/download/v0.0.244/ContentWorkbench-v0.0.244-mac-arm64.dmg",
+      "size": 36008986,
+      "sha256": "e414f5c1c1511ed7f5d4a050307357dc74b3136c7e924ab434daaca4f51155e3"
     },
     "macos/amd64": {
       "format": "dmg",
-      "fileName": "ContentWorkbench-v0.0.243-mac-x64.dmg",
-      "url": "https://gitcode.com/wendao-ai/wendao-ai-updates/releases/download/v0.0.243/ContentWorkbench-v0.0.243-mac-x64.dmg",
-      "size": 40641258,
-      "sha256": "95ccac422fb99ad0f072f37b9436f416787f490780a75881142ba2895eb0425a"
+      "fileName": "ContentWorkbench-v0.0.244-mac-x64.dmg",
+      "url": "https://gitcode.com/wendao-ai/wendao-ai-updates/releases/download/v0.0.244/ContentWorkbench-v0.0.244-mac-x64.dmg",
+      "size": 40654430,
+      "sha256": "a81afcc1d9d3839f78d552a07861e306c9c36c15bcbeae858628df145db091b5"
     },
     "windows/amd64": {
       "format": "zip",
-      "fileName": "ContentWorkbench-v0.0.243-win-x64.zip",
-      "url": "https://gitcode.com/wendao-ai/wendao-ai-updates/releases/download/v0.0.243/ContentWorkbench-v0.0.243-win-x64.zip",
-      "size": 49221927,
-      "sha256": "a7ef5c6fb4a1a647c8134888207a8718d64afff0395d58ce721c04ff29e60210"
+      "fileName": "ContentWorkbench-v0.0.244-win-x64.zip",
+      "url": "https://gitcode.com/wendao-ai/wendao-ai-updates/releases/download/v0.0.244/ContentWorkbench-v0.0.244-win-x64.zip",
+      "size": 49242351,
+      "sha256": "07c2c45664f9ced221bd3ea16aea1e94adb8f51b72b0c38c23d376af747e5c60"
     },
     "windows/arm64": {
       "format": "zip",
-      "fileName": "ContentWorkbench-v0.0.243-win-arm64.zip",
-      "url": "https://gitcode.com/wendao-ai/wendao-ai-updates/releases/download/v0.0.243/ContentWorkbench-v0.0.243-win-arm64.zip",
-      "size": 45661593,
-      "sha256": "48b02d4e5d3fa500406300f63c18af6dbfb8ef5f947b44bbe14c6d1b728b7699"
+      "fileName": "ContentWorkbench-v0.0.244-win-arm64.zip",
+      "url": "https://gitcode.com/wendao-ai/wendao-ai-updates/releases/download/v0.0.244/ContentWorkbench-v0.0.244-win-arm64.zip",
+      "size": 45680247,
+      "sha256": "84bdf364ce2133104285fd8a0207df423f055447c1352fb79aee85b8f18c2bfc"
     }
   },
   "browserExtensions": {
