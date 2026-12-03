@@ -2,18 +2,13 @@
   "schemaVersion": 2,
   "product": "wendao-ai",
   "channel": "stable",
-  "version": "0.0.247",
-  "publishedAt": "2026-12-03T11:32:04Z",
+  "version": "0.0.248",
+  "publishedAt": "2026-12-03T15:14:01Z",
   "releaseNotes": [
-    "新增：系列工作区新增对标爆文列表和热点裂变入口，可从对标文章生成多角度选题，也可管理学习样本并对比爆款与冷门文章。",
-    "优化：从「更多」移除创作工具箱，独立插件集中从「更多 → 插件」打开。文章详情区分「转成小红书图片」和插件的「按风格策划一组图卡」，新建中心的图片创作新增「做商品宣传图」入口。",
-    "优化：插件市场改为左侧分类、右侧插件列表。安装确认通过对照表说明平台与插件发布者的职责，并分区展示安装详情和权限。",
-    "优化：文章助手会在对话中显示正文润色记录和每轮状态。可以加载更早的记录、打开润色对比，也可以复制、朗读或下载润色结果。",
-    "优化：系列工作区集中展示选题、文章、复盘和系列方法，助手推荐卡片随窗口宽度展开。资料库整理了录入与采集入口，并支持从公众号文章分享链接识别订阅账号。",
-    "优化：资料库支持在文章中固定和引用资料片段、查看引用文章，并可配置向量服务按意思搜索。调整资料订阅、系列创作、海报文章和版本对比界面。",
-    "优化：选中订阅素材后可直接开始写作，也可以从 AI 选题回复里选一个角度进入创作工作台，带上本轮引用的素材。AI 选题面板显示可预览的素材清单，并缩小方向卡的按钮、行距和留白。",
-    "修复：修复中文标点后的 Markdown 加粗标记紧贴后文时显示为星号的问题，覆盖正文预览、编辑器和通过创意排版或导入模板生成的公众号草稿。",
-    "修复：新手引导会跟随当前操作，支持预览步骤、收起和结束。查看步骤移到卡片顶部，给练习按钮留出空间。平台管理弹窗的中英文长说明完整显示，滚动列表时仍能看到标题和关闭按钮。"
+    "优化：从系列进入知识库、参考库或创作首页后可以返回原系列。选题写作按简报带入目标平台，裂变卡片的长标题和标签可以换行。",
+    "优化：页面加载失败时显示狐文吉祥物和可复制的错误详情，可直接重新加载页面或返回首页。",
+    "修复：修复助理会话和消息时间被重复换算、显示偏差八小时的问题。",
+    "修复：修复系列已写文章沉淀经验时读取不到正文的问题，并在提取方法前检查学习样本是否足够。"
   ],
   "policy": {
     "minimumSupportedVersion": "",
@@ -30,31 +25,31 @@
   "packages": {
     "macos/arm64": {
       "format": "dmg",
-      "fileName": "ContentWorkbench-v0.0.247-mac-arm64.dmg",
-      "url": "https://gitcode.com/wendao-ai/wendao-ai-updates/releases/download/v0.0.247/ContentWorkbench-v0.0.247-mac-arm64.dmg",
-      "size": 36334411,
-      "sha256": "714820ef2ba7d7182f28e39f9041c05772e2dd496afabc171e3478af422204e6"
+      "fileName": "ContentWorkbench-v0.0.248-mac-arm64.dmg",
+      "url": "https://gitcode.com/wendao-ai/wendao-ai-updates/releases/download/v0.0.248/ContentWorkbench-v0.0.248-mac-arm64.dmg",
+      "size": 36344655,
+      "sha256": "0f590cb192ed94be3fc553862720d4fe0571b3bcced2ed7f0c1d07359e97d4a7"
     },
     "macos/amd64": {
       "format": "dmg",
-      "fileName": "ContentWorkbench-v0.0.247-mac-x64.dmg",
-      "url": "https://gitcode.com/wendao-ai/wendao-ai-updates/releases/download/v0.0.247/ContentWorkbench-v0.0.247-mac-x64.dmg",
-      "size": 40999443,
-      "sha256": "325cb636f4c441a5ff082ea7554c86df5081856e3d01751c74f11b253406180a"
+      "fileName": "ContentWorkbench-v0.0.248-mac-x64.dmg",
+      "url": "https://gitcode.com/wendao-ai/wendao-ai-updates/releases/download/v0.0.248/ContentWorkbench-v0.0.248-mac-x64.dmg",
+      "size": 41004219,
+      "sha256": "28dab4e1fcb6999a854db584938fa3e6dd846a5ff12ee6ff9ce460341c59c5d7"
     },
     "windows/amd64": {
       "format": "zip",
-      "fileName": "ContentWorkbench-v0.0.247-win-x64.zip",
-      "url": "https://gitcode.com/wendao-ai/wendao-ai-updates/releases/download/v0.0.247/ContentWorkbench-v0.0.247-win-x64.zip",
-      "size": 49648593,
-      "sha256": "14ccba90c000ec9fc914d3bb6984b3cb65e25bbf1f4a86b5d025307d34f486c7"
+      "fileName": "ContentWorkbench-v0.0.248-win-x64.zip",
+      "url": "https://gitcode.com/wendao-ai/wendao-ai-updates/releases/download/v0.0.248/ContentWorkbench-v0.0.248-win-x64.zip",
+      "size": 49662649,
+      "sha256": "cde3a04932cd44a0c55bef4384f0f75c5bd891d1830a95dc71f185f813fe6451"
     },
     "windows/arm64": {
       "format": "zip",
-      "fileName": "ContentWorkbench-v0.0.247-win-arm64.zip",
-      "url": "https://gitcode.com/wendao-ai/wendao-ai-updates/releases/download/v0.0.247/ContentWorkbench-v0.0.247-win-arm64.zip",
-      "size": 46071189,
-      "sha256": "1d9d7be45009f5e422898c92e134e0a94ade540cef5945fd2734a78f89d03264"
+      "fileName": "ContentWorkbench-v0.0.248-win-arm64.zip",
+      "url": "https://gitcode.com/wendao-ai/wendao-ai-updates/releases/download/v0.0.248/ContentWorkbench-v0.0.248-win-arm64.zip",
+      "size": 46067306,
+      "sha256": "d70eecab93968f436ba48a38f694b3728f3a1ffb0762cbdab74d38cd8cc8812d"
     }
   },
   "browserExtensions": {
