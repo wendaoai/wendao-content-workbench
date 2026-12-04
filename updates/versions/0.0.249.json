@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 2,
+  "product": "wendao-ai",
+  "channel": "stable",
+  "version": "0.0.249",
+  "publishedAt": "2026-12-04T09:16:02Z",
+  "releaseNotes": [
+    "新增：在公众号编辑抽屉增加凭据获取弹框，说明 AppID 和 AppSecret 的获取与填写步骤，并提供微信官方图文入口。",
+    "优化：优化对标库图文与视频笔记预览及画廊样式：采集并保留小红书博主头像、互动数与楼中楼评论层级；左媒体右文双栏预览支持视频播放、结构化评论与互动栏；统一画廊平台筛选归类、拆解/模板空态及视觉索引设置条布局。",
+    "优化：优化对话输入框为单层圆角布局与单行素材管理摘要，待发送队列支持拖拽排序、多选批量删除并统一接入通用悬停提示。",
+    "优化：优化系列与知识库上手引导：新增 3 步起步卡片、知识库浮层分工说明与条数展示、记观点与回流「去查看」直达、空态一键操作、新建系列默认建库、资料库反向关联系列及小助手动态欢迎指令。",
+    "优化：完善参考库的内容保存、阅读和博主管理。画廊支持粘贴整段分享文案保存单篇内容，公众号订阅遇到访问验证时可打开浏览器继续。系列工作区优化对标素材、方法论样本和裂变卡片，并支持保存开头模板的套法说明。",
+    "优化：支持直接新建空白文章，改进自动标题重试、配图与参考资料处理，保留从技能库返回时的对话草稿并在对话区提供失败重试。内置试用模型补充读图能力，系列选题支持按实际选择的内容形态生成草稿。",
+    "优化：统一顶栏语言与主题按钮悬停提示，补齐嵌入式小助手页头英文文案，并支持本机回环开发模式直接放行浏览器调试。",
+    "修复：NewsBing 自动授权找不到兼容浏览器时，提供 Chrome 和 Edge 官方下载入口，安装后可直接重试。",
+    "修复：使用统计总览显示累计用户数，按保留记录中的安装去重，切换日期时累计数保持一致。",
+    "修复：修复旧视频草稿缺少模型时未自动补选的问题。资料视频可重新选择失效的模型，扫描页可使用可用的读图模型。重试视频任务时，已保存的分镜、线稿和参考片分析可以继续使用。",
+    "修复：修复系列工作区与对标库/知识库新手引导问题：系列引导支持按「拆解与模板 → 热点裂变工坊」逐步推进并正常结束；修复使用指南弹窗内点击「记观点」被焦点恢复收起的问题并接入真实模板进度；补齐对标库与知识库专属引导文案和步骤说明，修复末步点击「完成引导」偶发 400 报错。",
+    "修复：公众号推送通道显示官方中转的白名单出口 IP，首次配置时也可一键复制。"
+  ],
+  "policy": {
+    "minimumSupportedVersion": "",
+    "allowSkip": true,
+    "remindAfterHours": 24,
+    "reason": ""
+  },
+  "supportedPlatforms": [
+    "macos/amd64",
+    "macos/arm64",
+    "windows/amd64",
+    "windows/arm64"
+  ],
+  "packages": {
+    "macos/arm64": {
+      "format": "dmg",
+      "fileName": "ContentWorkbench-v0.0.249-mac-arm64.dmg",
+      "url": "https://gitcode.com/wendao-ai/wendao-ai-updates/releases/download/v0.0.249/ContentWorkbench-v0.0.249-mac-arm64.dmg",
+      "size": 36371880,
+      "sha256": "8f94bf4c47a95b8c0e12b0ebffd22c73be194211ee1a7c5bf98d130f76be77f0"
+    },
+    "macos/amd64": {
+      "format": "dmg",
+      "fileName": "ContentWorkbench-v0.0.249-mac-x64.dmg",
+      "url": "https://gitcode.com/wendao-ai/wendao-ai-updates/releases/download/v0.0.249/ContentWorkbench-v0.0.249-mac-x64.dmg",
+      "size": 41063099,
+      "sha256": "3c00ccbcf243b2ee27238b88ac56c2fef445df3ea03ee8e2a8987936311b8a3e"
+    },
+    "windows/amd64": {
+      "format": "zip",
+      "fileName": "ContentWorkbench-v0.0.249-win-x64.zip",
+      "url": "https://gitcode.com/wendao-ai/wendao-ai-updates/releases/download/v0.0.249/ContentWorkbench-v0.0.249-win-x64.zip",
+      "size": 49723470,
+      "sha256": "7370f1d483fd54f76ed381bf940e5fee3df45f3f77a19421d6becb2168e2af77"
+    },
+    "windows/arm64": {
+      "format": "zip",
+      "fileName": "ContentWorkbench-v0.0.249-win-arm64.zip",
+      "url": "https://gitcode.com/wendao-ai/wendao-ai-updates/releases/download/v0.0.249/ContentWorkbench-v0.0.249-win-arm64.zip",
+      "size": 46135953,
+      "sha256": "2de0994b2de667bdfa66e5d77770a72a8a2f9bec0059a127966ab36dc9388788"
+    }
+  },
+  "browserExtensions": {
+    "version": "0.1.9",
+    "minimumChromiumVersion": "116",
+    "packages": {
+      "chrome": {
+        "fileName": "wendao-ai-browser-ext-v0.1.9-chrome.zip",
+        "url": "https://gitcode.com/wendao-ai/wendao-ai-updates/releases/download/browser-extension-v0.1.9/wendao-ai-browser-ext-v0.1.9-chrome.zip",
+        "size": 572056,
+        "sha256": "ea22bc5819c7fef4336502de353eda01c8bf218f769e8670824c9121c58f48de"
+      },
+      "edge": {
+        "fileName": "wendao-ai-browser-ext-v0.1.9-edge.zip",
+        "url": "https://gitcode.com/wendao-ai/wendao-ai-updates/releases/download/browser-extension-v0.1.9/wendao-ai-browser-ext-v0.1.9-edge.zip",
+        "size": 572056,
+        "sha256": "ea22bc5819c7fef4336502de353eda01c8bf218f769e8670824c9121c58f48de"
+      }
+    }
+  }
+}
