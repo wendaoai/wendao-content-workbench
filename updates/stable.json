@@ -2,21 +2,24 @@
   "schemaVersion": 2,
   "product": "wendao-ai",
   "channel": "stable",
-  "version": "0.0.249",
-  "publishedAt": "2026-12-04T09:16:02Z",
+  "version": "0.0.250",
+  "publishedAt": "2026-12-06T05:59:29Z",
   "releaseNotes": [
-    "新增：在公众号编辑抽屉增加凭据获取弹框，说明 AppID 和 AppSecret 的获取与填写步骤，并提供微信官方图文入口。",
-    "优化：优化对标库图文与视频笔记预览及画廊样式：采集并保留小红书博主头像、互动数与楼中楼评论层级；左媒体右文双栏预览支持视频播放、结构化评论与互动栏；统一画廊平台筛选归类、拆解/模板空态及视觉索引设置条布局。",
-    "优化：优化对话输入框为单层圆角布局与单行素材管理摘要，待发送队列支持拖拽排序、多选批量删除并统一接入通用悬停提示。",
-    "优化：优化系列与知识库上手引导：新增 3 步起步卡片、知识库浮层分工说明与条数展示、记观点与回流「去查看」直达、空态一键操作、新建系列默认建库、资料库反向关联系列及小助手动态欢迎指令。",
-    "优化：完善参考库的内容保存、阅读和博主管理。画廊支持粘贴整段分享文案保存单篇内容，公众号订阅遇到访问验证时可打开浏览器继续。系列工作区优化对标素材、方法论样本和裂变卡片，并支持保存开头模板的套法说明。",
-    "优化：支持直接新建空白文章，改进自动标题重试、配图与参考资料处理，保留从技能库返回时的对话草稿并在对话区提供失败重试。内置试用模型补充读图能力，系列选题支持按实际选择的内容形态生成草稿。",
-    "优化：统一顶栏语言与主题按钮悬停提示，补齐嵌入式小助手页头英文文案，并支持本机回环开发模式直接放行浏览器调试。",
-    "修复：NewsBing 自动授权找不到兼容浏览器时，提供 Chrome 和 Edge 官方下载入口，安装后可直接重试。",
-    "修复：使用统计总览显示累计用户数，按保留记录中的安装去重，切换日期时累计数保持一致。",
-    "修复：修复旧视频草稿缺少模型时未自动补选的问题。资料视频可重新选择失效的模型，扫描页可使用可用的读图模型。重试视频任务时，已保存的分镜、线稿和参考片分析可以继续使用。",
-    "修复：修复系列工作区与对标库/知识库新手引导问题：系列引导支持按「拆解与模板 → 热点裂变工坊」逐步推进并正常结束；修复使用指南弹窗内点击「记观点」被焦点恢复收起的问题并接入真实模板进度；补齐对标库与知识库专属引导文案和步骤说明，修复末步点击「完成引导」偶发 400 报错。",
-    "修复：公众号推送通道显示官方中转的白名单出口 IP，首次配置时也可一键复制。"
+    "优化：优化内容规则检查与资源库资料页体验：内容规则检查改为白话结论与四类扫描卡片，命中风险直接内联展开并提供 6 项可勾选发布前人工自查清单；资源库资料页拆分为「我的资料」与「内置创作指南」两个标签，个人资料空态清晰引导且内置指南改为清爽阅读卡片。",
+    "优化：修复同名系列误绑、跨库拆解权限、批量拆解失败覆盖和裂变重复提交问题。拆解历史可追溯，首页草稿被覆盖后可撤销恢复。",
+    "优化：修复大批量读取时的 SQLite 查询阻塞。对标库按真实总数筛选并支持按发布时间分页，画廊可直接查看或发起拆解。",
+    "优化：公众号草稿推送弹框在图片区域显示读取或压缩进度，处理结束后展示图片体积和压缩结果。",
+    "优化：合并内容检测概览与人工、AI、疑似占比。段落卡片可直接勾选批量润色，模型和技能可在工具栏调整，检测历史可以折叠。",
+    "优化：对标库采用多列瀑布流，筛选时保留列表过渡，并将图像理解索引开关放到筛选栏。采集、导入、索引诊断和资料库设置可在全宽工作区打开。",
+    "优化：打通系列、知识库、对标库与写稿首页全链路闭环并修复关键体验断点：统一对标库与系列结构化拆解卡（支持独立库状态同步、双向直达、作者名筛选、发布时间排序与失败队列清理），优化知识库检索相关性阈值、关键词高亮、跨库归属标注、未保存切库拦截及完整正文带稿，收敛写稿首页为单行系列挂载条并注入金句弹药与避坑规则，修复空白文章编辑跳转与已删除源资料回查卡死问题。",
+    "优化：收紧首页创作底栏。点击笔形图标可新建空白文章，生成按钮在准备、预览和生成期间保持宽度稳定。",
+    "优化：正文更新后提示重新检测。批量润色时可通过固定进度栏查看进展并定位到正在处理的检测块。",
+    "优化：爆款拆解和热点裂变改为后台任务。刷新或切换页面后可以继续查看进度和结果。",
+    "优化：知识库支持滚动加载和三栏预览。系列工作区新增起步引导、裂变上下文、双列开头模板和成稿标题搜索。",
+    "优化：系列工作区按素材与模板、选题与创作、热点裂变和成稿组织，并可直接查看本系列知识库。",
+    "修复：修复对标库拆解报告的加载错误，提交拆解后显示后台处理提示。",
+    "修复：内容检测页的润色模型图标与名称保持单行对齐，展开菜单可查看完整模型名。",
+    "修复：恢复选题助手通用的右侧竖排工具轨与单行底部操作栏，修复浅色主题下技能选择和发散角度控件显示异常，并补齐待发送队列与输入区的视觉层级分隔。"
   ],
   "policy": {
     "minimumSupportedVersion": "",
@@ -33,31 +36,31 @@
   "packages": {
     "macos/arm64": {
       "format": "dmg",
-      "fileName": "ContentWorkbench-v0.0.249-mac-arm64.dmg",
-      "url": "https://gitcode.com/wendao-ai/wendao-ai-updates/releases/download/v0.0.249/ContentWorkbench-v0.0.249-mac-arm64.dmg",
-      "size": 36371880,
-      "sha256": "8f94bf4c47a95b8c0e12b0ebffd22c73be194211ee1a7c5bf98d130f76be77f0"
+      "fileName": "ContentWorkbench-v0.0.250-mac-arm64.dmg",
+      "url": "https://gitcode.com/wendao-ai/wendao-ai-updates/releases/download/v0.0.250/ContentWorkbench-v0.0.250-mac-arm64.dmg",
+      "size": 36418855,
+      "sha256": "52e9e2df893b8e5ae5d6c52b1441d38ace39a276956fc423b494ac97cf5c0b10"
     },
     "macos/amd64": {
       "format": "dmg",
-      "fileName": "ContentWorkbench-v0.0.249-mac-x64.dmg",
-      "url": "https://gitcode.com/wendao-ai/wendao-ai-updates/releases/download/v0.0.249/ContentWorkbench-v0.0.249-mac-x64.dmg",
-      "size": 41063099,
-      "sha256": "3c00ccbcf243b2ee27238b88ac56c2fef445df3ea03ee8e2a8987936311b8a3e"
+      "fileName": "ContentWorkbench-v0.0.250-mac-x64.dmg",
+      "url": "https://gitcode.com/wendao-ai/wendao-ai-updates/releases/download/v0.0.250/ContentWorkbench-v0.0.250-mac-x64.dmg",
+      "size": 41092084,
+      "sha256": "5c5bfc7fd4dfacf665a80b6e55ec268ab81a193276dd5f3b19737b9e97e23d00"
     },
     "windows/amd64": {
       "format": "zip",
-      "fileName": "ContentWorkbench-v0.0.249-win-x64.zip",
-      "url": "https://gitcode.com/wendao-ai/wendao-ai-updates/releases/download/v0.0.249/ContentWorkbench-v0.0.249-win-x64.zip",
-      "size": 49723470,
-      "sha256": "7370f1d483fd54f76ed381bf940e5fee3df45f3f77a19421d6becb2168e2af77"
+      "fileName": "ContentWorkbench-v0.0.250-win-x64.zip",
+      "url": "https://gitcode.com/wendao-ai/wendao-ai-updates/releases/download/v0.0.250/ContentWorkbench-v0.0.250-win-x64.zip",
+      "size": 49810897,
+      "sha256": "f96f04fa3cb6f221b60bee627fd4149a2dc47c4c1b04241f35143fe86d3cdfea"
     },
     "windows/arm64": {
       "format": "zip",
-      "fileName": "ContentWorkbench-v0.0.249-win-arm64.zip",
-      "url": "https://gitcode.com/wendao-ai/wendao-ai-updates/releases/download/v0.0.249/ContentWorkbench-v0.0.249-win-arm64.zip",
-      "size": 46135953,
-      "sha256": "2de0994b2de667bdfa66e5d77770a72a8a2f9bec0059a127966ab36dc9388788"
+      "fileName": "ContentWorkbench-v0.0.250-win-arm64.zip",
+      "url": "https://gitcode.com/wendao-ai/wendao-ai-updates/releases/download/v0.0.250/ContentWorkbench-v0.0.250-win-arm64.zip",
+      "size": 46210061,
+      "sha256": "ac768fd8f199a43771d996d5b0f169da818a4a66777ff2db2d33983721076457"
     }
   },
   "browserExtensions": {
