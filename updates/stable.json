@@ -2,22 +2,18 @@
   "schemaVersion": 2,
   "product": "wendao-ai",
   "channel": "stable",
-  "version": "0.0.253",
-  "publishedAt": "2026-12-09T13:22:48Z",
+  "version": "0.0.254",
+  "publishedAt": "2026-12-10T03:57:04Z",
   "releaseNotes": [
-    "新增：支持在发布前压缩图片并保留原图。可将图片设为仅作封面，正文预览和浏览器填入会跳过该图，封面可单独保存。",
-    "新增：新增 Agnes 免费模型渠道插件，可从插件面板配置连接并导入文本和生图模型。模型选择器按渠道显示并支持搜索。",
-    "新增：新增《荣耀时刻》模板，支持蓝白竖题封面、8 秒滑动缩放和 5 秒旋转配图动效。草稿直连与中转支持保留动效关键帧。",
-    "优化：插件处理时显示居中的加载弹框，随当前主题和吉祥物切换，处理结束后自动关闭。",
-    "修复：修复中转推送贴图时长配文触发微信摘要限制的问题，使用首张贴图作为封面，避免重复上传封面。",
-    "修复：修复秀米分享链接误读为单张封面的问题。参考原文现在显示可滚动的正文，可单独选择正文图片和动画图集的静态首帧。",
-    "修复：修复页面编排中误报失败，显示各步骤实际耗时并提供原文排版恢复入口。公众号成稿正文按阅读顺序纵排，成稿保存后可直接查看，视觉检查按需展开。"
+    "优化：重整知识库和系列工作区。知识库支持统一目录、列表／画廊／时间轴、跨库搜索、快捷入库和批量操作。系列支持卡片统计、选题与热点裂变、资料与套路管理，以及成稿复盘和金句回流。",
+    "修复：完善正文生成的排队、进度和重试状态，保留已保存草稿。改进逐页制作、失败恢复与执行日志，并支持按原页序导出已完成的画册页面。优化原文排版的文字样式和图片还原。",
+    "安全：管理员可以暂停异常网络的官方体验或工作台访问。受到访问限制时，狐文会显示入群方式和核验编号。"
   ],
   "policy": {
-    "minimumSupportedVersion": "",
-    "allowSkip": true,
+    "minimumSupportedVersion": "0.0.254",
+    "allowSkip": false,
     "remindAfterHours": 24,
-    "reason": ""
+    "reason": "请更新到最新版本，以继续使用狐文。"
   },
   "supportedPlatforms": [
     "macos/amd64",
@@ -28,31 +24,31 @@
   "packages": {
     "macos/arm64": {
       "format": "dmg",
-      "fileName": "ContentWorkbench-v0.0.253-mac-arm64.dmg",
-      "url": "https://gitcode.com/wendao-ai/wendao-ai-updates/releases/download/v0.0.253/ContentWorkbench-v0.0.253-mac-arm64.dmg",
-      "size": 36530016,
-      "sha256": "5f395c3353b66eebaec3ce508c7e7704cb0e26f5b1599560bc491f8df550b4fc"
+      "fileName": "ContentWorkbench-v0.0.254-mac-arm64.dmg",
+      "url": "https://gitcode.com/wendao-ai/wendao-ai-updates/releases/download/v0.0.254/ContentWorkbench-v0.0.254-mac-arm64.dmg",
+      "size": 36610880,
+      "sha256": "937e9d68f1e013e9d9b9f7800658368e7605d8b992fe6ee41095493e9cb08177"
     },
     "macos/amd64": {
       "format": "dmg",
-      "fileName": "ContentWorkbench-v0.0.253-mac-x64.dmg",
-      "url": "https://gitcode.com/wendao-ai/wendao-ai-updates/releases/download/v0.0.253/ContentWorkbench-v0.0.253-mac-x64.dmg",
-      "size": 41219328,
-      "sha256": "03e9cfa62f2201e042cebcf3b2cfa93c3f25dca76f1be32a5351b95ea2dff064"
+      "fileName": "ContentWorkbench-v0.0.254-mac-x64.dmg",
+      "url": "https://gitcode.com/wendao-ai/wendao-ai-updates/releases/download/v0.0.254/ContentWorkbench-v0.0.254-mac-x64.dmg",
+      "size": 41298012,
+      "sha256": "4865cf559cdcb537694dff84f112887a0da5814ba60428c754da1e774ff6df7a"
     },
     "windows/amd64": {
       "format": "zip",
-      "fileName": "ContentWorkbench-v0.0.253-win-x64.zip",
-      "url": "https://gitcode.com/wendao-ai/wendao-ai-updates/releases/download/v0.0.253/ContentWorkbench-v0.0.253-win-x64.zip",
-      "size": 49956440,
-      "sha256": "62e13f4cdd8c07fdf96b4f2ad7ace62e80c7557b0a01fd3a359d1d0961748475"
+      "fileName": "ContentWorkbench-v0.0.254-win-x64.zip",
+      "url": "https://gitcode.com/wendao-ai/wendao-ai-updates/releases/download/v0.0.254/ContentWorkbench-v0.0.254-win-x64.zip",
+      "size": 50066794,
+      "sha256": "0e1122c18f450e5a759e7a8d71f60c5af5989b6ac646996cc89d91ac2ca179ca"
     },
     "windows/arm64": {
       "format": "zip",
-      "fileName": "ContentWorkbench-v0.0.253-win-arm64.zip",
-      "url": "https://gitcode.com/wendao-ai/wendao-ai-updates/releases/download/v0.0.253/ContentWorkbench-v0.0.253-win-arm64.zip",
-      "size": 46366035,
-      "sha256": "a8223969ca6d8929656a8d6b3c27b4e1e3568b882bfc64617758062ab3b42a94"
+      "fileName": "ContentWorkbench-v0.0.254-win-arm64.zip",
+      "url": "https://gitcode.com/wendao-ai/wendao-ai-updates/releases/download/v0.0.254/ContentWorkbench-v0.0.254-win-arm64.zip",
+      "size": 46470642,
+      "sha256": "68c76ec6d595f515e9bd75fe6f72a23fdb80ef66876935a6cddcb313d2fb2e8d"
     }
   },
   "browserExtensions": {
