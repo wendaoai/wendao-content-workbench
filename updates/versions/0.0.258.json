@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 2,
+  "product": "wendao-ai",
+  "channel": "stable",
+  "version": "0.0.258",
+  "publishedAt": "2026-12-13T10:54:48Z",
+  "releaseNotes": [
+    "新增：Windows ZIP 新增「狐文启动修复」，遇到桌面界面崩溃时可重新打开狐文，或复制启动报错发给支持人员。",
+    "优化：缩小「黑红快剪」预览中的标题，统一文章视频和视频工作室中的英文名称，并更新样式说明。",
+    "优化：资料库、内容库、画布、视频创作等页面统一使用狐文吉祥物空状态，随墨言或笺语设置切换。筛选无结果时在筛选栏下方显示紧凑提示。",
+    "优化：重构文章排版弹框的顶栏、画布工具条与满宽首屏模板卡片，修复快捷模板预览双层背景色差，并在发布文章的发前自查中新增排版状态与一键排版入口。",
+    "修复：使用自带全宽开场大图的导入排版模板并添加文章封面时，封面仅保留为公众号元数据，不再重复插入正文顶部与开场大图重叠。预览、复制和公众号草稿保持一致。",
+    "修复：修复 YouTube @handle 首次订阅数据库约束错误、收件箱列表因空参数不显示、B 站降级分支忽略首次同步条数上限、TikTok 单视频误订阅与条数输入框无法清空等问题；补齐多平台作品标题与发布时间展示、带文案分享链接识别，并优化微信读书串行节拍、限流熔断冷却与书架缓存防风控策略。",
+    "修复：修复用中文输入法搜索账号时结果区闪动和登录二维码加载失败后难以重试的问题。扫码会话过期时，重新登录后会继续原来的公众号搜索。",
+    "修复：识别微信读书 -2041 频控码并启用 15 分钟磁盘持久化冷却、列表 20~28 秒安全翻页节拍、阅读器上下文请求头与 /web/login/renewal 自动续期，并从正文 og:url 回填 WR1 文章的真实公众号原文链接。"
+  ],
+  "policy": {
+    "minimumSupportedVersion": "",
+    "allowSkip": true,
+    "remindAfterHours": 24,
+    "reason": ""
+  },
+  "supportedPlatforms": [
+    "macos/amd64",
+    "macos/arm64",
+    "windows/amd64",
+    "windows/arm64"
+  ],
+  "packages": {
+    "macos/arm64": {
+      "format": "dmg",
+      "fileName": "ContentWorkbench-v0.0.258-mac-arm64.dmg",
+      "url": "https://gitcode.com/wendao-ai/wendao-ai-updates/releases/download/v0.0.258/ContentWorkbench-v0.0.258-mac-arm64.dmg",
+      "size": 37237229,
+      "sha256": "be0d1724b7e1fe443082ca804d533b12035378ed133741b05f6f526548a6b66b"
+    },
+    "macos/amd64": {
+      "format": "dmg",
+      "fileName": "ContentWorkbench-v0.0.258-mac-x64.dmg",
+      "url": "https://gitcode.com/wendao-ai/wendao-ai-updates/releases/download/v0.0.258/ContentWorkbench-v0.0.258-mac-x64.dmg",
+      "size": 41970083,
+      "sha256": "edf4017c4035545b4ec7b8be0108debab6a8ef4c3a8127c71ae84379b74d16eb"
+    },
+    "windows/amd64": {
+      "format": "zip",
+      "fileName": "ContentWorkbench-v0.0.258-win-x64.zip",
+      "url": "https://gitcode.com/wendao-ai/wendao-ai-updates/releases/download/v0.0.258/ContentWorkbench-v0.0.258-win-x64.zip",
+      "size": 52209911,
+      "sha256": "e8f7248d5e1a97d92440247c4aba2ad44f7bf25ebf2ff965a79b4163181cadbf"
+    },
+    "windows/arm64": {
+      "format": "zip",
+      "fileName": "ContentWorkbench-v0.0.258-win-arm64.zip",
+      "url": "https://gitcode.com/wendao-ai/wendao-ai-updates/releases/download/v0.0.258/ContentWorkbench-v0.0.258-win-arm64.zip",
+      "size": 48452690,
+      "sha256": "80cd317f91854d185781f143cef76cd049ed4038c6de6412d6706f59c87b920b"
+    }
+  },
+  "browserExtensions": {
+    "version": "0.1.9",
+    "minimumChromiumVersion": "116",
+    "packages": {
+      "chrome": {
+        "fileName": "wendao-ai-browser-ext-v0.1.9-chrome.zip",
+        "url": "https://gitcode.com/wendao-ai/wendao-ai-updates/releases/download/browser-extension-v0.1.9/wendao-ai-browser-ext-v0.1.9-chrome.zip",
+        "size": 572056,
+        "sha256": "ea22bc5819c7fef4336502de353eda01c8bf218f769e8670824c9121c58f48de"
+      },
+      "edge": {
+        "fileName": "wendao-ai-browser-ext-v0.1.9-edge.zip",
+        "url": "https://gitcode.com/wendao-ai/wendao-ai-updates/releases/download/browser-extension-v0.1.9/wendao-ai-browser-ext-v0.1.9-edge.zip",
+        "size": 572056,
+        "sha256": "ea22bc5819c7fef4336502de353eda01c8bf218f769e8670824c9121c58f48de"
+      }
+    }
+  }
+}
