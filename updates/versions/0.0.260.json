@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 2,
+  "product": "wendao-ai",
+  "channel": "stable",
+  "version": "0.0.260",
+  "publishedAt": "2026-12-14T14:23:39Z",
+  "releaseNotes": [
+    "修复：修复微头条编辑保存时丢失开头小标题，以及微头条、小红书笔记和头条长文预览隐藏与稿件标题同名首段的问题。"
+  ],
+  "policy": {
+    "minimumSupportedVersion": "",
+    "allowSkip": true,
+    "remindAfterHours": 24,
+    "reason": ""
+  },
+  "supportedPlatforms": [
+    "macos/amd64",
+    "macos/arm64",
+    "windows/amd64",
+    "windows/arm64"
+  ],
+  "packages": {
+    "macos/arm64": {
+      "format": "dmg",
+      "fileName": "ContentWorkbench-v0.0.260-mac-arm64.dmg",
+      "url": "https://gitcode.com/wendao-ai/wendao-ai-updates/releases/download/v0.0.260/ContentWorkbench-v0.0.260-mac-arm64.dmg",
+      "size": 37369279,
+      "sha256": "c274288fb9ff94ed76ff92e31382e9581bc185a2b3701e6d1426d1e8184557b1"
+    },
+    "macos/amd64": {
+      "format": "dmg",
+      "fileName": "ContentWorkbench-v0.0.260-mac-x64.dmg",
+      "url": "https://gitcode.com/wendao-ai/wendao-ai-updates/releases/download/v0.0.260/ContentWorkbench-v0.0.260-mac-x64.dmg",
+      "size": 42104275,
+      "sha256": "b1a5b5c7ce29c7702f515216097e32b88dc24c3641765da0a4a1308b28125f84"
+    },
+    "windows/amd64": {
+      "format": "zip",
+      "fileName": "ContentWorkbench-v0.0.260-win-x64.zip",
+      "url": "https://gitcode.com/wendao-ai/wendao-ai-updates/releases/download/v0.0.260/ContentWorkbench-v0.0.260-win-x64.zip",
+      "size": 52427913,
+      "sha256": "5b8729d5bc93bfd73fe1057975ba930f1404378beb9859546f76d1d8c420fba6"
+    },
+    "windows/arm64": {
+      "format": "zip",
+      "fileName": "ContentWorkbench-v0.0.260-win-arm64.zip",
+      "url": "https://gitcode.com/wendao-ai/wendao-ai-updates/releases/download/v0.0.260/ContentWorkbench-v0.0.260-win-arm64.zip",
+      "size": 48653300,
+      "sha256": "4cf5af8dc263aee9fe402a2ab85cdc23dced664dd22dacdd5f41e62fbbc370d0"
+    }
+  },
+  "browserExtensions": {
+    "version": "0.1.9",
+    "minimumChromiumVersion": "116",
+    "packages": {
+      "chrome": {
+        "fileName": "wendao-ai-browser-ext-v0.1.9-chrome.zip",
+        "url": "https://gitcode.com/wendao-ai/wendao-ai-updates/releases/download/browser-extension-v0.1.9/wendao-ai-browser-ext-v0.1.9-chrome.zip",
+        "size": 572056,
+        "sha256": "ea22bc5819c7fef4336502de353eda01c8bf218f769e8670824c9121c58f48de"
+      },
+      "edge": {
+        "fileName": "wendao-ai-browser-ext-v0.1.9-edge.zip",
+        "url": "https://gitcode.com/wendao-ai/wendao-ai-updates/releases/download/browser-extension-v0.1.9/wendao-ai-browser-ext-v0.1.9-edge.zip",
+        "size": 572056,
+        "sha256": "ea22bc5819c7fef4336502de353eda01c8bf218f769e8670824c9121c58f48de"
+      }
+    }
+  }
+}
