@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "product": "wendao-ai-browser-ext",
+  "version": "0.1.16",
+  "releasedAt": "2026-12-14",
+  "releaseUrl": "https://gitcode.com/wendao-ai/wendao-ai-updates/releases/tag/browser-extension-v0.1.16",
+  "packages": {
+    "chrome": {
+      "browser": "Chrome / Edge",
+      "format": "zip",
+      "purpose": "install",
+      "fileName": "wendao-ai-browser-ext-0.1.16-chrome.zip",
+      "url": "https://gitcode.com/wendao-ai/wendao-ai-updates/releases/download/browser-extension-v0.1.16/wendao-ai-browser-ext-0.1.16-chrome.zip",
+      "size": 665851,
+      "sha256": "1496140ea88298cb90ab20d5cd0948cd5656c344a286e9b431ffa6756ab8aa49"
+    },
+    "firefox": {
+      "browser": "Firefox",
+      "format": "zip",
+      "purpose": "temporary-test",
+      "fileName": "wendao-ai-browser-ext-0.1.16-firefox-temporary-test.zip",
+      "url": "https://gitcode.com/wendao-ai/wendao-ai-updates/releases/download/browser-extension-v0.1.16/wendao-ai-browser-ext-0.1.16-firefox-temporary-test.zip",
+      "size": 665888,
+      "sha256": "dd5e915bcdb7ae2979112d7d15e85dad5e46b837f83570c2e2ce331a8c88e93e"
+    }
+  },
+  "releases": [
+    {
+      "version": "0.1.16",
+      "date": "2026-12-14",
+      "title": {
+        "zh": "修复头条草稿回执与插件交接恢复",
+        "en": "Toutiao draft receipts and browser handoff recovery"
+      },
+      "points": {
+        "zh": [
+          "头条页面已确认草稿保存时，即使页面未返回草稿 ID，也能回传已保存状态。",
+          "上一项发布任务正在填入或等待回执同步时，保留新任务的交接凭据，处理完后可重新连接。",
+          "复用插件浮窗样式以减小发布包，并修复 Firefox 工具栏的更新角标。"
+        ],
+        "en": [
+          "A confirmed Toutiao save now reports success even when the editor omits the draft ID.",
+          "You can reconnect a new handoff after the previous task finishes or its receipt syncs.",
+          "Shared overlay styles reduce the package size, and the Firefox update badge works in the toolbar."
+        ]
+      }
+    }
+  ]
+}
