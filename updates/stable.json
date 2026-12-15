@@ -2,10 +2,10 @@
   "schemaVersion": 2,
   "product": "wendao-ai",
   "channel": "stable",
-  "version": "0.0.260",
-  "publishedAt": "2026-12-14T14:23:39Z",
+  "version": "0.0.261",
+  "publishedAt": "2026-12-15T05:18:06Z",
   "releaseNotes": [
-    "修复：修复微头条编辑保存时丢失开头小标题，以及微头条、小红书笔记和头条长文预览隐藏与稿件标题同名首段的问题。"
+    "新增：新增基于 Go + WebView2 的 Windows 现代单文件安装与卸载程序（cwinstaller / cwsetup），支持自主选择安装路径（默认优先 D 盘、无 D 盘自动回退）、自动创建桌面与开始菜单「狐文」快捷方式（去除架构后缀）以及卸载时默认保留本地创作数据。"
   ],
   "policy": {
     "minimumSupportedVersion": "",
@@ -22,31 +22,47 @@
   "packages": {
     "macos/arm64": {
       "format": "dmg",
-      "fileName": "ContentWorkbench-v0.0.260-mac-arm64.dmg",
-      "url": "https://gitcode.com/wendao-ai/wendao-ai-updates/releases/download/v0.0.260/ContentWorkbench-v0.0.260-mac-arm64.dmg",
-      "size": 37369279,
-      "sha256": "c274288fb9ff94ed76ff92e31382e9581bc185a2b3701e6d1426d1e8184557b1"
+      "fileName": "ContentWorkbench-v0.0.261-mac-arm64.dmg",
+      "url": "https://gitcode.com/wendao-ai/wendao-ai-updates/releases/download/v0.0.261/ContentWorkbench-v0.0.261-mac-arm64.dmg",
+      "size": 37369403,
+      "sha256": "afb3bc7410016e04a7a04c526296fb0a5abd62e2f07e1d30494691c98c672388"
     },
     "macos/amd64": {
       "format": "dmg",
-      "fileName": "ContentWorkbench-v0.0.260-mac-x64.dmg",
-      "url": "https://gitcode.com/wendao-ai/wendao-ai-updates/releases/download/v0.0.260/ContentWorkbench-v0.0.260-mac-x64.dmg",
-      "size": 42104275,
-      "sha256": "b1a5b5c7ce29c7702f515216097e32b88dc24c3641765da0a4a1308b28125f84"
+      "fileName": "ContentWorkbench-v0.0.261-mac-x64.dmg",
+      "url": "https://gitcode.com/wendao-ai/wendao-ai-updates/releases/download/v0.0.261/ContentWorkbench-v0.0.261-mac-x64.dmg",
+      "size": 42106127,
+      "sha256": "11863418d747e7e71b9e338299ff8d99f81849cdcd8ac1ee6423234e0b307c8a"
     },
     "windows/amd64": {
       "format": "zip",
-      "fileName": "ContentWorkbench-v0.0.260-win-x64.zip",
-      "url": "https://gitcode.com/wendao-ai/wendao-ai-updates/releases/download/v0.0.260/ContentWorkbench-v0.0.260-win-x64.zip",
-      "size": 52427913,
-      "sha256": "5b8729d5bc93bfd73fe1057975ba930f1404378beb9859546f76d1d8c420fba6"
+      "fileName": "ContentWorkbench-v0.0.261-win-x64.zip",
+      "url": "https://gitcode.com/wendao-ai/wendao-ai-updates/releases/download/v0.0.261/ContentWorkbench-v0.0.261-win-x64.zip",
+      "size": 52428219,
+      "sha256": "72af9d7d1a9b930358337714628e53622179abb69deb412ce901ccc4c48eaf7a"
     },
     "windows/arm64": {
       "format": "zip",
-      "fileName": "ContentWorkbench-v0.0.260-win-arm64.zip",
-      "url": "https://gitcode.com/wendao-ai/wendao-ai-updates/releases/download/v0.0.260/ContentWorkbench-v0.0.260-win-arm64.zip",
-      "size": 48653300,
-      "sha256": "4cf5af8dc263aee9fe402a2ab85cdc23dced664dd22dacdd5f41e62fbbc370d0"
+      "fileName": "ContentWorkbench-v0.0.261-win-arm64.zip",
+      "url": "https://gitcode.com/wendao-ai/wendao-ai-updates/releases/download/v0.0.261/ContentWorkbench-v0.0.261-win-arm64.zip",
+      "size": 48653574,
+      "sha256": "68f81610058b86df15c00a060512450a7d5d97db8e1c5dfcc2ed5c8d598c54f3"
+    }
+  },
+  "installers": {
+    "windows/amd64": {
+      "format": "exe",
+      "fileName": "ContentWorkbench-v0.0.261-win-x64.exe",
+      "url": "https://gitcode.com/wendao-ai/wendao-ai-updates/releases/download/v0.0.261/ContentWorkbench-v0.0.261-win-x64.exe",
+      "size": 64519263,
+      "sha256": "7a89b9d3284c0ee3e41741594891ece1e404f9cc2dbb00e4337c3eff133c2b6e"
+    },
+    "windows/arm64": {
+      "format": "exe",
+      "fileName": "ContentWorkbench-v0.0.261-win-arm64.exe",
+      "url": "https://gitcode.com/wendao-ai/wendao-ai-updates/releases/download/v0.0.261/ContentWorkbench-v0.0.261-win-arm64.exe",
+      "size": 59847084,
+      "sha256": "fa516f5f50c4f01b95126f45f4a73034502c8fd2c30795c4675a25590c958591"
     }
   },
   "browserExtensions": {
