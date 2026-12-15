@@ -179,7 +179,7 @@ Official installers are published across the channels below. Visit the [Official
 | Platform | Architecture | Package | Installation |
 | --- | --- | --- | --- |
 | **macOS** | Apple Silicon (M-series) / Intel (x64) | `.dmg` | Open the DMG and drag **Huwen** into **Applications** |
-| **Windows** | x64 (Intel / AMD) / ARM64 | `.zip` | Extract the full archive and launch `狐文.exe` inside the folder (keep resource files together) |
+| **Windows** | x64 (Intel / AMD) / ARM64 | `.exe` (recommended) or `.zip` | Double-click the `.exe` and follow the prompts. For the `.zip`, extract the full archive and launch `狐文.exe` from the extracted folder. |
 
 - **Download Channels**: [Official Site](https://www.asfop.top/en/#download) · [GitHub Releases](https://github.com/wendaoai/wendao-content-workbench/releases/latest) · [GitCode Releases](https://gitcode.com/wendao-ai/wendao-ai-updates/releases) · [Gitee Releases](https://gitee.com/wendaoai/wendao-content-workbench/releases)
 - **macOS First Launch Note**: If a test build without Apple notarization is blocked on first launch, open **System Settings → Privacy & Security**, locate Huwen, and click **Open Anyway**.

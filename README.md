@@ -40,6 +40,8 @@
 
 公开安装包已在 [GitCode Releases](https://gitcode.com/wendao-ai/wendao-ai-updates/releases) 和 [GitHub Releases](https://github.com/wendaoai/wendao-content-workbench/releases/latest) 提供。也可查看 [Gitee Releases](https://gitee.com/wendaoai/wendao-content-workbench/releases)。前往[官网下载页](https://www.asfop.top/#download)，按系统和芯片选择对应安装包；具体平台与格式以当前附件为准。
 
+Windows 提供 x64（Intel / AMD）和 ARM64 两种架构。推荐下载 `.exe` 安装版，双击后按提示完成安装。也可以下载 `.zip` 解压版，完整解压后在文件夹中运行 `狐文.exe`。
+
 安装后，在设置中配置 AI 服务，也可以按应用提供的体验额度开始创作。模型、图片、语音、音乐、视频、联网搜索和外部检测等服务的额度与费用，按实际配置及服务商规则计算。
 
 ## 配置自己的 AI 服务
