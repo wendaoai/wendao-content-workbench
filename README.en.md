@@ -27,7 +27,7 @@ A local-first desktop AI writing & content operations workbench for creators and
 
 <br />
 
-![Huwen v0.0.236 Home Composer: select target platform, account, writing skill, and AI model in one place](assets/screens/v236-en-home.webp)
+![Huwen v0.0.261 Creator Workbench showing platforms, writing skills, model selection, and saved topics](assets/screens/v261-en-home.webp)
 
 > All interface screenshots on this page are captured directly from **v0.0.236** in English UI mode. Click any image to view full size.
 
@@ -65,7 +65,7 @@ Aggregate an 8-category desktop news stream, platform rankings, hourly trend cha
 
 > [Hotspots & Topic Discovery](https://www.asfop.top/en/features/topic-planning/) · [Learning Library](https://www.asfop.top/en/features/learning-library/)
 
-![Huwen v0.0.236 Hotspots and Topic Discovery: 8-category feed, trend charts, and event clustering](assets/screens/v236-en-hotspots.webp)
+![Huwen v0.0.261 Trends and Topics showing section filters, reporting trends, and event clusters](assets/screens/v261-en-hotspots.webp)
 
 ---
 
@@ -77,7 +77,7 @@ Import your own **custom writing skills from a ZIP archive or local folder**, ma
 
 > [AI Article Writing](https://www.asfop.top/en/features/ai-writing/) · [Creation Templates & Skills](https://www.asfop.top/en/features/creation-templates/) · [Series Writing](https://www.asfop.top/en/features/series-writing/)
 
-![Huwen v0.0.236 Writing Skills Library: built-in reference cards and custom skill import](assets/screens/v236-en-skills.webp)
+![Huwen v0.0.261 Skill Management showing the built-in catalog, use filters, and skill details](assets/screens/v261-en-skills.webp)
 
 ---
 
@@ -101,7 +101,7 @@ Turn any draft into **Xiaohongshu visual notes**, **knowledge cards**, and **mul
 
 > [Smart Formatting](https://www.asfop.top/en/features/wechat-layout/) · [Xiaohongshu Visuals](https://www.asfop.top/en/features/xiaohongshu/) · [Multi-Page Posters](https://www.asfop.top/en/features/multi-page-posters/) · [Card Studio](https://www.asfop.top/en/features/card-maker/)
 
-![Huwen v0.0.236 Side-by-Side Editor: Markdown editing with live formatted layout preview](assets/screens/v236-en-editor.webp)
+![Huwen v0.0.261 article editor with the source on the left and live preview on the right](assets/screens/v261-en-editor.webp)
 
 ---
 
@@ -112,9 +112,9 @@ Turn any draft into **Xiaohongshu visual notes**, **knowledge cards**, and **mul
 
 > [Infinite Canvas](https://www.asfop.top/en/features/canvas/) · [AI Image Studio](https://www.asfop.top/en/features/image-studio/) · [Product Image Sets](https://www.asfop.top/en/features/product-images/) · [Stickers](https://www.asfop.top/en/features/stickers/) · [Wallpapers](https://www.asfop.top/en/features/wallpaper/)
 
-![Huwen v0.0.236 Infinite Canvas: visual project workspace for posters and marketing sets](assets/screens/v236-en-canvas-poster.webp)
+![Huwen v0.0.261 Infinite Canvas project list organized by platform](assets/screens/v261-en-canvas-poster.webp)
 
-![Huwen v0.0.236 AI Image Studio: conversational image generation, references, and gallery](assets/screens/v236-en-image-gallery.webp)
+![Huwen v0.0.261 Creation Hub showing the image prompt, reference image controls, and model selector](assets/screens/v261-en-image-gallery.webp)
 
 ---
 
@@ -127,7 +127,7 @@ Manage WeChat Official Accounts, Xiaohongshu, Toutiao, and other platform accoun
 
 > [Account Matrix & Operations](https://www.asfop.top/en/features/account-operations/) · [Scheduled Creation](https://www.asfop.top/en/features/scheduled-writing/) · [Draft Push & Handoff](https://www.asfop.top/en/features/publishing/) · [Export & Download Center](https://www.asfop.top/en/features/export-download/)
 
-![Huwen v0.0.236 Account Matrix: platform filters, linked series, and publishing status](assets/screens/v236-en-accounts.webp)
+![Huwen v0.0.261 account matrix showing sample accounts, linked series, and sign-in status](assets/screens/v261-en-accounts.webp)
 
 ---
 
@@ -179,7 +179,7 @@ Official installers are published across the channels below. Visit the [Official
 | Platform | Architecture | Package | Installation |
 | --- | --- | --- | --- |
 | **macOS** | Apple Silicon (M-series) / Intel (x64) | `.dmg` | Open the DMG and drag **Huwen** into **Applications** |
-| **Windows** | x64 (Intel / AMD) / ARM64 | `.exe` (recommended) or `.zip` | Double-click the `.exe` and follow the prompts. For the `.zip`, extract the full archive and launch `狐文.exe` from the extracted folder. |
+| **Windows** | x64 (Intel / AMD) / ARM64 | `.exe` (recommended) or portable `.zip` | Double-click the `.exe` and follow the prompts. The portable `.zip` requires no installation. Extract the full archive and open `狐文.exe` from the extracted folder. |
 
 - **Download Channels**: [Official Site](https://www.asfop.top/en/#download) · [GitHub Releases](https://github.com/wendaoai/wendao-content-workbench/releases/latest) · [GitCode Releases](https://gitcode.com/wendao-ai/wendao-ai-updates/releases) · [Gitee Releases](https://gitee.com/wendaoai/wendao-content-workbench/releases)
 - **macOS First Launch Note**: If a test build without Apple notarization is blocked on first launch, open **System Settings → Privacy & Security**, locate Huwen, and click **Open Anyway**.
@@ -194,7 +194,7 @@ Open **Settings → AI Services** to connect your preferred models, or begin wit
 
 > [Model & Desktop Settings](https://www.asfop.top/en/features/model-settings/)
 
-![Huwen v0.0.236 AI Service Settings: default model overview, provider setup, and OpenRouter free catalog](assets/screens/v236-en-settings.webp)
+![Huwen v0.0.261 AI Services showing default models, configured services, and official trials](assets/screens/v261-en-settings.webp)
 
 ### 3. Optional: Browser Publish Assistant
 

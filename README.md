@@ -20,7 +20,7 @@
 
 小助手可以搜索资料、创建草稿、改稿、生图和制作视频。创作工具还包括可视化工作流、角色与音色管理、剪辑字幕、3D 导演台、资源市场，以及多账号运营与收入查看。稿件、工程和创作记录在本机管理，AI 服务按需要配置。
 
-![狐文 v0.0.236 创作首页，展示平台与账号选择、写作技能和实时热榜](assets/screens/v236-zh-home.webp)
+![狐文 v0.0.261 创作首页，展示平台、写作技能、模型和待写选题](assets/screens/v261-zh-home.webp)
 
 新版界面截图来自 v0.0.236，标有 v204 的图片来自 v0.0.204。新版官网可以按步骤查看热点发现、起稿、技能选择、排版、画布和账号管理。
 
@@ -40,7 +40,7 @@
 
 公开安装包已在 [GitCode Releases](https://gitcode.com/wendao-ai/wendao-ai-updates/releases) 和 [GitHub Releases](https://github.com/wendaoai/wendao-content-workbench/releases/latest) 提供。也可查看 [Gitee Releases](https://gitee.com/wendaoai/wendao-content-workbench/releases)。前往[官网下载页](https://www.asfop.top/#download)，按系统和芯片选择对应安装包；具体平台与格式以当前附件为准。
 
-Windows 提供 x64（Intel / AMD）和 ARM64 两种架构。推荐下载 `.exe` 安装版，双击后按提示完成安装。也可以下载 `.zip` 解压版，完整解压后在文件夹中运行 `狐文.exe`。
+Windows 提供 x64（Intel / AMD）和 ARM64 两种架构。推荐下载 `.exe` 安装版，双击后按提示完成安装。也提供 **`.zip` 便携版，免安装，解压即用**。完整解压后，在文件夹中打开 `狐文.exe`。
 
 安装后，在设置中配置 AI 服务，也可以按应用提供的体验额度开始创作。模型、图片、语音、音乐、视频、联网搜索和外部检测等服务的额度与费用，按实际配置及服务商规则计算。
 
@@ -55,7 +55,7 @@ Windows 提供 x64（Intel / AMD）和 ARM64 两种架构。推荐下载 `.exe` 
 
 [查看 AI 服务设置](https://www.asfop.top/features/model-settings/) · [使用帮助](https://ccnczqdy0ar6.feishu.cn/wiki/KcBAwnmFJiugFtkgIqlcccr3nPg)
 
-![狐文 v0.0.236 AI 服务与模型设置：默认模型速览、自由配置与 OpenRouter 免费模型目录](assets/screens/v236-zh-settings.webp)
+![狐文 v0.0.261 AI 服务设置，查看默认模型、已添加服务和官方体验模型](assets/screens/v261-zh-settings.webp)
 
 ## 平台热点、订阅资讯与 AI 选题
 
@@ -65,9 +65,9 @@ Windows 提供 x64（Intel / AMD）和 ARM64 两种架构。推荐下载 `.exe` 
 
 [了解选题与热点功能](https://www.asfop.top/features/topic-planning/)
 
-![选题工作台：整理选题、查看策划并进入创作](https://cdn.jsdelivr.net/gh/wendaoai/wendao-content-workbench@f4bf23153860d7dfd22528133a1b0c27a15654c3/assets/screens/v204-topic-library.webp)
+![狐文 v0.0.261 我的选题，按写作状态筛选并进入创作](assets/screens/v261-zh-topic-library.webp)
 
-![狐文 v0.0.236 热点与话题发现：8 栏目资讯流、趋势图与事件聚合](assets/screens/v236-zh-hotspots.webp)
+![狐文 v0.0.261 热点与话题发现，展示栏目筛选、报道趋势和事件列表](assets/screens/v261-zh-hotspots.webp)
 
 ## 公众号 AI 写作与联网搜索：从主题和资料开始起稿
 
@@ -77,7 +77,7 @@ Windows 提供 x64（Intel / AMD）和 ARM64 两种架构。推荐下载 `.exe` 
 
 [了解 AI 文章写作](https://www.asfop.top/features/ai-writing/) · [创作模板与写作技能](https://www.asfop.top/features/creation-templates/)
 
-![狐文 v0.0.236 正文编辑与实时排版预览](assets/screens/v236-zh-editor.webp)
+![狐文 v0.0.261 双栏正文编辑，左侧撰写，右侧实时预览](assets/screens/v261-zh-editor.webp)
 
 ## 小助手：查资料、写稿、生图与制作视频
 
@@ -93,7 +93,7 @@ Windows 提供 x64（Intel / AMD）和 ARM64 两种架构。推荐下载 `.exe` 
 
 [创作模板与写作技能](https://www.asfop.top/features/creation-templates/) · [系列内容创作](https://www.asfop.top/features/series-writing/)
 
-![狐文 v0.0.236 创作技能库：内置参考卡预览与自定义技能导入](assets/screens/v236-zh-skills.webp)
+![狐文 v0.0.261 技能管理，展示内置技能目录、用途筛选和技能详情](assets/screens/v261-zh-skills.webp)
 
 ## 去 AI 味与文章润色：逐节改写，查看修改差异
 
@@ -135,7 +135,7 @@ AI 文章润色会结合上下文逐节调整表达，减少套话、重复和�
 
 [了解 AI 图片工作台](https://www.asfop.top/features/image-studio/)
 
-![狐文 v0.0.236 AI 图片工作台：多轮对话生图、参考图与本地图库管理](assets/screens/v236-zh-image-gallery.webp)
+![狐文 v0.0.261 新建中心，输入生图提示词、添加参考图并选择模型](assets/screens/v261-zh-image-gallery.webp)
 
 图片创作还覆盖 [AI 表情包制作](https://www.asfop.top/features/stickers/)与[壁纸生成](https://www.asfop.top/features/wallpaper/)，可以结合参考素材生成、调整并导出。
 
@@ -149,7 +149,7 @@ AI 文章润色会结合上下文逐节调整表达，减少套话、重复和�
 
 ![小红书成品预览：同时查看笔记文案、封面与多页配图](https://cdn.jsdelivr.net/gh/wendaoai/wendao-content-workbench@f4bf23153860d7dfd22528133a1b0c27a15654c3/assets/screens/v204-xhs-preview.webp)
 
-![狐文 v0.0.236 无限画布：按平台与项目组织视觉方案与多页海报](assets/screens/v236-zh-canvas-poster.webp)
+![狐文 v0.0.261 无限画布，按平台浏览并管理创作项目](assets/screens/v261-zh-canvas-poster.webp)
 
 ## 统一图层编辑器：从整页设计到逐项修改
 
@@ -203,7 +203,7 @@ AI 文章润色会结合上下文逐节调整表达，减少套话、重复和�
 
 [多账号运营与收入查看](https://www.asfop.top/features/account-operations/) · [定时创作计划](https://www.asfop.top/features/scheduled-writing/)
 
-![狐文 v0.0.236 账号矩阵：平台筛选、关联系列与发布连接状态](assets/screens/v236-zh-accounts.webp)
+![狐文 v0.0.261 账号矩阵，展示示例账号、关联系列和登录发布状态](assets/screens/v261-zh-accounts.webp)
 
 ## 本地知识库、内容管理与离线导出
 
