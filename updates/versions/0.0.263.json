@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 2,
+  "product": "wendao-ai",
+  "channel": "stable",
+  "version": "0.0.263",
+  "publishedAt": "2026-12-15T15:18:13Z",
+  "releaseNotes": [
+    "新增：事件手册可根据入库原文自动归纳和更新，写作辅助会引用匹配的手册内容和可查看的原文。",
+    "新增：支持从插件市场安装七牛云模型插件，使用邀请入口注册，浏览模型并按天或按小时查询用量。狐文也可配置七牛云连接，用于模型生成、联网搜索和音视频转写。",
+    "新增：新增 Agnes 国际版插件，原 Agnes 免费模型渠道更名为国内版。两版可同时安装，分别管理 API Key、自动调度和用量统计。",
+    "新增：新增知乎和百家号扫码添加入口，整合小红书扫码识别流程，在账号设置中查看登录进度和识别结果。",
+    "优化：在桌面端显示模型体验的领取状态、剩余额度和用完提示。",
+    "优化：将转写操作和进度放到时间线，按当前素材状态提供转写和恢复入口。",
+    "修复：修正抖音链接类型识别，让参考库按平台和链接类型采集素材。",
+    "修复：切换筛选后，实时榜单会清除旧结果，失败时可按当前条件重试。修复只填结束日期时筛选未生效，并支持同时选择多个内容领域。",
+    "修复：在插件市场安装或更新时，可以取消卡住的插件包下载，并在当前页面重试。",
+    "修复：我的关注按关注行业、关键词和排除词筛选热点，在平台热榜保存偏好后可直接查看筛选结果。",
+    "修复：整理插件市场列表和错误提示，目录读取失败时仍按界面语言显示内置分类名称。插件页面区分状态读取失败和停用，并提供对应的重试或启用操作。",
+    "修复：调整 Agnes 国内版和国际版的密钥池表格列宽，让窄桌面窗口中的测试、启停和删除按钮完整显示。"
+  ],
+  "policy": {
+    "minimumSupportedVersion": "",
+    "allowSkip": true,
+    "remindAfterHours": 24,
+    "reason": ""
+  },
+  "supportedPlatforms": [
+    "macos/amd64",
+    "macos/arm64",
+    "windows/amd64",
+    "windows/arm64"
+  ],
+  "packages": {
+    "macos/arm64": {
+      "format": "dmg",
+      "fileName": "ContentWorkbench-v0.0.263-mac-arm64.dmg",
+      "url": "https://gitcode.com/wendao-ai/wendao-ai-updates/releases/download/v0.0.263/ContentWorkbench-v0.0.263-mac-arm64.dmg",
+      "size": 37471951,
+      "sha256": "5ddd8d5e3ed7ace9df24bfd13533721016e2328fbc9cec919541ec13e1cc6a45"
+    },
+    "macos/amd64": {
+      "format": "dmg",
+      "fileName": "ContentWorkbench-v0.0.263-mac-x64.dmg",
+      "url": "https://gitcode.com/wendao-ai/wendao-ai-updates/releases/download/v0.0.263/ContentWorkbench-v0.0.263-mac-x64.dmg",
+      "size": 42244168,
+      "sha256": "1a8dc8f25c9542beaa89f2787eec9a49424ad23c5f763ed335c1556907deac5b"
+    },
+    "windows/amd64": {
+      "format": "zip",
+      "fileName": "ContentWorkbench-v0.0.263-win-x64.zip",
+      "url": "https://gitcode.com/wendao-ai/wendao-ai-updates/releases/download/v0.0.263/ContentWorkbench-v0.0.263-win-x64.zip",
+      "size": 52570950,
+      "sha256": "026867420bb76fb2976fc7afbd2d5bce34da92d8bce6ae7ed56a05237eaa0a0d"
+    },
+    "windows/arm64": {
+      "format": "zip",
+      "fileName": "ContentWorkbench-v0.0.263-win-arm64.zip",
+      "url": "https://gitcode.com/wendao-ai/wendao-ai-updates/releases/download/v0.0.263/ContentWorkbench-v0.0.263-win-arm64.zip",
+      "size": 48777505,
+      "sha256": "d22467910d25a812a8baf70de5a3cf0cad2d08677ed4316869c037415a7a6db5"
+    }
+  },
+  "installers": {
+    "windows/amd64": {
+      "format": "exe",
+      "fileName": "ContentWorkbench-v0.0.263-win-x64.exe",
+      "url": "https://gitcode.com/wendao-ai/wendao-ai-updates/releases/download/v0.0.263/ContentWorkbench-v0.0.263-win-x64.exe",
+      "size": 64661994,
+      "sha256": "6fa87245c53b7d10257be36690d4bb01d37d3d4d22e55b33deb230f959c02556"
+    },
+    "windows/arm64": {
+      "format": "exe",
+      "fileName": "ContentWorkbench-v0.0.263-win-arm64.exe",
+      "url": "https://gitcode.com/wendao-ai/wendao-ai-updates/releases/download/v0.0.263/ContentWorkbench-v0.0.263-win-arm64.exe",
+      "size": 59971015,
+      "sha256": "eda2e989010938571690498713c2d79e44438cfd44267401178fdd9d15cf230b"
+    }
+  },
+  "browserExtensions": {
+    "version": "0.1.9",
+    "minimumChromiumVersion": "116",
+    "packages": {
+      "chrome": {
+        "fileName": "wendao-ai-browser-ext-v0.1.9-chrome.zip",
+        "url": "https://gitcode.com/wendao-ai/wendao-ai-updates/releases/download/browser-extension-v0.1.9/wendao-ai-browser-ext-v0.1.9-chrome.zip",
+        "size": 572056,
+        "sha256": "ea22bc5819c7fef4336502de353eda01c8bf218f769e8670824c9121c58f48de"
+      },
+      "edge": {
+        "fileName": "wendao-ai-browser-ext-v0.1.9-edge.zip",
+        "url": "https://gitcode.com/wendao-ai/wendao-ai-updates/releases/download/browser-extension-v0.1.9/wendao-ai-browser-ext-v0.1.9-edge.zip",
+        "size": 572056,
+        "sha256": "ea22bc5819c7fef4336502de353eda01c8bf218f769e8670824c9121c58f48de"
+      }
+    }
+  }
+}
