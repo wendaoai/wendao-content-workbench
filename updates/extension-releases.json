@@ -1,30 +1,48 @@
 {
   "schemaVersion": 1,
   "product": "wendao-ai-browser-ext",
-  "version": "0.1.16",
-  "releasedAt": "2026-12-14",
-  "releaseUrl": "https://gitcode.com/wendao-ai/wendao-ai-updates/releases/tag/browser-extension-v0.1.16",
+  "version": "0.1.17",
+  "releasedAt": "2026-12-15",
+  "releaseUrl": "https://gitcode.com/wendao-ai/wendao-ai-updates/releases/tag/browser-extension-v0.1.17",
   "packages": {
     "chrome": {
       "browser": "Chrome / Edge",
       "format": "zip",
       "purpose": "install",
-      "fileName": "wendao-ai-browser-ext-0.1.16-chrome.zip",
-      "url": "https://gitcode.com/wendao-ai/wendao-ai-updates/releases/download/browser-extension-v0.1.16/wendao-ai-browser-ext-0.1.16-chrome.zip",
-      "size": 665851,
-      "sha256": "1496140ea88298cb90ab20d5cd0948cd5656c344a286e9b431ffa6756ab8aa49"
+      "fileName": "wendao-ai-browser-ext-0.1.17-chrome.zip",
+      "url": "https://gitcode.com/wendao-ai/wendao-ai-updates/releases/download/browser-extension-v0.1.17/wendao-ai-browser-ext-0.1.17-chrome.zip",
+      "size": 637194,
+      "sha256": "f7625a7bb855d6635aedbe27e56f9789aff1cc33ef32d5ca2be7f3a62a40921a"
     },
     "firefox": {
       "browser": "Firefox",
       "format": "zip",
       "purpose": "temporary-test",
-      "fileName": "wendao-ai-browser-ext-0.1.16-firefox-temporary-test.zip",
-      "url": "https://gitcode.com/wendao-ai/wendao-ai-updates/releases/download/browser-extension-v0.1.16/wendao-ai-browser-ext-0.1.16-firefox-temporary-test.zip",
-      "size": 665888,
-      "sha256": "dd5e915bcdb7ae2979112d7d15e85dad5e46b837f83570c2e2ce331a8c88e93e"
+      "fileName": "wendao-ai-browser-ext-0.1.17-firefox-temporary-test.zip",
+      "url": "https://gitcode.com/wendao-ai/wendao-ai-updates/releases/download/browser-extension-v0.1.17/wendao-ai-browser-ext-0.1.17-firefox-temporary-test.zip",
+      "size": 637229,
+      "sha256": "091678624270794175d5ce4f46387000e7ca96b9b716903a784b04389e4a5ff7"
     }
   },
   "releases": [
+    {
+      "version": "0.1.17",
+      "date": "2026-12-15",
+      "title": {
+        "zh": "插件弹窗更新与头条任务恢复",
+        "en": "Extension updates and Toutiao handoff recovery"
+      },
+      "points": {
+        "zh": [
+          "弹窗顶部新增检查更新。新版狐文桌面端可在托管目录内原地更新插件。",
+          "上一项头条任务还在处理或等待回执同步时，保留新任务的交接链接，处理完后可重新连接。"
+        ],
+        "en": [
+          "Check for updates from the popup header. A compatible Huwen desktop app can update the extension in its managed folder.",
+          "If a previous task is running or waiting to sync, the new Toutiao handoff stays available for reconnection."
+        ]
+      }
+    },
     {
       "version": "0.1.16",
       "date": "2026-12-14",
