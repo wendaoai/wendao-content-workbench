@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 2,
+  "product": "wendao-ai",
+  "channel": "stable",
+  "version": "0.0.264",
+  "publishedAt": "2026-12-16T04:23:26Z",
+  "releaseNotes": [
+    "新增：可直接分段或全文润色，无需先进行朱雀检测。独立检测页可带着匹配的检测结果进入润色工作台，未完成的段落可继续处理。",
+    "新增：定时收录后自动拆解爆款、归纳模板、总结赛道观点和写法，并发现新事件和拆分事件手册。看板显示各环节进度，支持按任务配置模型和重试用的备用模型。",
+    "新增：检测出的 AI 和疑似 AI 段落可用已有的「深度降疑似」技能和默认写作模型去 AI 味，支持预览、采用和恢复原段。",
+    "优化：七牛云模型插件支持验证 API Key、导入连接和启停模型，并将选择同步到狐文。",
+    "优化：按公网 IP 核对官方模型体验领取状态，并分项显示体验服务的可用状态和剩余额度。",
+    "修复：修复单篇文章处于待核对状态时锁死同公众号其他文章推送的问题，并为中转重试、取消、重新推送补齐查询退避重试与 400 拒绝判别。",
+    "修复：修复编辑正文时换图和移除无响应的问题，并解决图片加载失败时重新加载按钮与图片操作按钮互相遮挡的问题。",
+    "修复：恢复正式版的头条号标题技能选择。首页标题生成失败时可用原技能版本重试，标题工作台默认选用创作时使用的技能。",
+    "修复：修复含转义冒号的分享链接识别。",
+    "修复：改进草稿推送前的中转任务查询和失败提示。首次查询失败可重试，已有推送记录的任务继续查询原任务。",
+    "修复：文章助手、伴侣和创作工作区可引用技能目录中的固定版本，排队后的任务会保留提交时选定的版本。"
+  ],
+  "policy": {
+    "minimumSupportedVersion": "",
+    "allowSkip": true,
+    "remindAfterHours": 24,
+    "reason": ""
+  },
+  "supportedPlatforms": [
+    "macos/amd64",
+    "macos/arm64",
+    "windows/amd64",
+    "windows/arm64"
+  ],
+  "packages": {
+    "macos/arm64": {
+      "format": "dmg",
+      "fileName": "ContentWorkbench-v0.0.264-mac-arm64.dmg",
+      "url": "https://gitcode.com/wendao-ai/wendao-ai-updates/releases/download/v0.0.264/ContentWorkbench-v0.0.264-mac-arm64.dmg",
+      "size": 37500483,
+      "sha256": "1029e82190bcea87511b3a8ced7c4e5ee5c146448235726d5be1935e53074c38"
+    },
+    "macos/amd64": {
+      "format": "dmg",
+      "fileName": "ContentWorkbench-v0.0.264-mac-x64.dmg",
+      "url": "https://gitcode.com/wendao-ai/wendao-ai-updates/releases/download/v0.0.264/ContentWorkbench-v0.0.264-mac-x64.dmg",
+      "size": 42263921,
+      "sha256": "7eda99b4883a3cbad3852c3b687772a16273ddaee47bc4b39155ceaeb45fbd29"
+    },
+    "windows/amd64": {
+      "format": "zip",
+      "fileName": "ContentWorkbench-v0.0.264-win-x64.zip",
+      "url": "https://gitcode.com/wendao-ai/wendao-ai-updates/releases/download/v0.0.264/ContentWorkbench-v0.0.264-win-x64.zip",
+      "size": 52618335,
+      "sha256": "c62bd69c988b7686b86dd5348fa7af39f20f4ff02b1350088951ded073809cc0"
+    },
+    "windows/arm64": {
+      "format": "zip",
+      "fileName": "ContentWorkbench-v0.0.264-win-arm64.zip",
+      "url": "https://gitcode.com/wendao-ai/wendao-ai-updates/releases/download/v0.0.264/ContentWorkbench-v0.0.264-win-arm64.zip",
+      "size": 48814361,
+      "sha256": "981c4c7f225223c98cc3120b8db3df5a5b806767a07eb3be5e03497061f12ed5"
+    }
+  },
+  "installers": {
+    "windows/amd64": {
+      "format": "exe",
+      "fileName": "ContentWorkbench-v0.0.264-win-x64.exe",
+      "url": "https://gitcode.com/wendao-ai/wendao-ai-updates/releases/download/v0.0.264/ContentWorkbench-v0.0.264-win-x64.exe",
+      "size": 64709379,
+      "sha256": "c29e4b5072dafc2e0949d1c923cd04ce7468a5e568e740b7136af7b73550aed9"
+    },
+    "windows/arm64": {
+      "format": "exe",
+      "fileName": "ContentWorkbench-v0.0.264-win-arm64.exe",
+      "url": "https://gitcode.com/wendao-ai/wendao-ai-updates/releases/download/v0.0.264/ContentWorkbench-v0.0.264-win-arm64.exe",
+      "size": 60007871,
+      "sha256": "ac4f06fbeafe8cbc10217ae61944248de0d268e6d5f322e1ba2fbfa91ea7a092"
+    }
+  },
+  "browserExtensions": {
+    "version": "0.1.9",
+    "minimumChromiumVersion": "116",
+    "packages": {
+      "chrome": {
+        "fileName": "wendao-ai-browser-ext-v0.1.9-chrome.zip",
+        "url": "https://gitcode.com/wendao-ai/wendao-ai-updates/releases/download/browser-extension-v0.1.9/wendao-ai-browser-ext-v0.1.9-chrome.zip",
+        "size": 572056,
+        "sha256": "ea22bc5819c7fef4336502de353eda01c8bf218f769e8670824c9121c58f48de"
+      },
+      "edge": {
+        "fileName": "wendao-ai-browser-ext-v0.1.9-edge.zip",
+        "url": "https://gitcode.com/wendao-ai/wendao-ai-updates/releases/download/browser-extension-v0.1.9/wendao-ai-browser-ext-v0.1.9-edge.zip",
+        "size": 572056,
+        "sha256": "ea22bc5819c7fef4336502de353eda01c8bf218f769e8670824c9121c58f48de"
+      }
+    }
+  }
+}
