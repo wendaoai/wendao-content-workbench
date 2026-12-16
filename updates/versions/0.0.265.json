@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 2,
+  "product": "wendao-ai",
+  "channel": "stable",
+  "version": "0.0.265",
+  "publishedAt": "2026-12-16T07:05:15Z",
+  "releaseNotes": [
+    "修复：修复可灵 4.0 使用默认分辨率生成公众号封面时返回 400 的问题。已启用官方七牛云插件时，狐文会自动获取模型协议和出图参数更新，无需重新配置。"
+  ],
+  "policy": {
+    "minimumSupportedVersion": "",
+    "allowSkip": true,
+    "remindAfterHours": 24,
+    "reason": ""
+  },
+  "supportedPlatforms": [
+    "macos/amd64",
+    "macos/arm64",
+    "windows/amd64",
+    "windows/arm64"
+  ],
+  "packages": {
+    "macos/arm64": {
+      "format": "dmg",
+      "fileName": "ContentWorkbench-v0.0.265-mac-arm64.dmg",
+      "url": "https://gitcode.com/wendao-ai/wendao-ai-updates/releases/download/v0.0.265/ContentWorkbench-v0.0.265-mac-arm64.dmg",
+      "size": 37512631,
+      "sha256": "c4f8310dc73eb77688761a82aca6f24f0cdbb189938025e083dfdf2f8548b2f8"
+    },
+    "macos/amd64": {
+      "format": "dmg",
+      "fileName": "ContentWorkbench-v0.0.265-mac-x64.dmg",
+      "url": "https://gitcode.com/wendao-ai/wendao-ai-updates/releases/download/v0.0.265/ContentWorkbench-v0.0.265-mac-x64.dmg",
+      "size": 42267709,
+      "sha256": "9f0dbff6ad80241063fd67aa94c3469eb9210d2857030886fe1df4101585c17a"
+    },
+    "windows/amd64": {
+      "format": "zip",
+      "fileName": "ContentWorkbench-v0.0.265-win-x64.zip",
+      "url": "https://gitcode.com/wendao-ai/wendao-ai-updates/releases/download/v0.0.265/ContentWorkbench-v0.0.265-win-x64.zip",
+      "size": 52621774,
+      "sha256": "7e1004bc627c22341f3ce5fad53453a9f7ef949ac0e5be332d21c3c714375359"
+    },
+    "windows/arm64": {
+      "format": "zip",
+      "fileName": "ContentWorkbench-v0.0.265-win-arm64.zip",
+      "url": "https://gitcode.com/wendao-ai/wendao-ai-updates/releases/download/v0.0.265/ContentWorkbench-v0.0.265-win-arm64.zip",
+      "size": 48838927,
+      "sha256": "4dd0ac3c5c2976c8f35b858d4b708e0c54e5010c33e33e9393fa1b7775bcb537"
+    }
+  },
+  "installers": {
+    "windows/amd64": {
+      "format": "exe",
+      "fileName": "ContentWorkbench-v0.0.265-win-x64.exe",
+      "url": "https://gitcode.com/wendao-ai/wendao-ai-updates/releases/download/v0.0.265/ContentWorkbench-v0.0.265-win-x64.exe",
+      "size": 64712818,
+      "sha256": "9ceadca7bc42e04baee5e80efbd617b02b4dc3656cc049af847becc275258020"
+    },
+    "windows/arm64": {
+      "format": "exe",
+      "fileName": "ContentWorkbench-v0.0.265-win-arm64.exe",
+      "url": "https://gitcode.com/wendao-ai/wendao-ai-updates/releases/download/v0.0.265/ContentWorkbench-v0.0.265-win-arm64.exe",
+      "size": 60032437,
+      "sha256": "1887855e49c27f3332aeb23af7c023e8d169958e4402466e41b4193822d06fb2"
+    }
+  },
+  "browserExtensions": {
+    "version": "0.1.9",
+    "minimumChromiumVersion": "116",
+    "packages": {
+      "chrome": {
+        "fileName": "wendao-ai-browser-ext-v0.1.9-chrome.zip",
+        "url": "https://gitcode.com/wendao-ai/wendao-ai-updates/releases/download/browser-extension-v0.1.9/wendao-ai-browser-ext-v0.1.9-chrome.zip",
+        "size": 572056,
+        "sha256": "ea22bc5819c7fef4336502de353eda01c8bf218f769e8670824c9121c58f48de"
+      },
+      "edge": {
+        "fileName": "wendao-ai-browser-ext-v0.1.9-edge.zip",
+        "url": "https://gitcode.com/wendao-ai/wendao-ai-updates/releases/download/browser-extension-v0.1.9/wendao-ai-browser-ext-v0.1.9-edge.zip",
+        "size": 572056,
+        "sha256": "ea22bc5819c7fef4336502de353eda01c8bf218f769e8670824c9121c58f48de"
+      }
+    }
+  }
+}
