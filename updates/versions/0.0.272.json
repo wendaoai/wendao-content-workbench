@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 2,
+  "product": "wendao-ai",
+  "channel": "stable",
+  "version": "0.0.272",
+  "publishedAt": "2026-12-22T06:36:35Z",
+  "releaseNotes": [
+    "优化：优化首页图片处理详情的布局，合并同类失败。错误较长时可在弹层内滚动查看，并可从详情直接打开图片管理。",
+    "修复：修复「再生成 3 套」选中已安装的导入模板时报错的问题，支持带大尺寸内嵌装饰的模板正常生成候选。",
+    "修复：参考原文卡片显示正文和配图。当前模型未开启图片理解时，有正文的参考可自动完成正文风格分析，纯图和显式选图会提示更换模型或开启图片理解。",
+    "修复：官网下载区在主更新索引不可用时会尝试两个公开备份仓，并保留已核验的安装包链接，减少限流导致的版本滞后。",
+    "修复：技能配置导入 Markdown 时保留缩进和换行。文件读取失败会保留当前编辑内容，可重新选择文件后继续导入。"
+  ],
+  "policy": {
+    "minimumSupportedVersion": "",
+    "allowSkip": true,
+    "remindAfterHours": 24,
+    "reason": ""
+  },
+  "supportedPlatforms": [
+    "macos/amd64",
+    "macos/arm64",
+    "windows/amd64",
+    "windows/arm64"
+  ],
+  "packages": {
+    "macos/arm64": {
+      "format": "dmg",
+      "fileName": "ContentWorkbench-v0.0.272-mac-arm64.dmg",
+      "url": "https://gitcode.com/wendao-ai/wendao-ai-updates/releases/download/v0.0.272/ContentWorkbench-v0.0.272-mac-arm64.dmg",
+      "size": 37886169,
+      "sha256": "e0b2ae3e6b4b2ce8eb9cb3e573d6886b4529fb3f10fe38dd92e16d7a157ca600"
+    },
+    "macos/amd64": {
+      "format": "dmg",
+      "fileName": "ContentWorkbench-v0.0.272-mac-x64.dmg",
+      "url": "https://gitcode.com/wendao-ai/wendao-ai-updates/releases/download/v0.0.272/ContentWorkbench-v0.0.272-mac-x64.dmg",
+      "size": 42689333,
+      "sha256": "3af1b512d6d9586d7a8a5baa703acb50dbf8bb22dea3233d778c7655071cd93c"
+    },
+    "windows/amd64": {
+      "format": "zip",
+      "fileName": "ContentWorkbench-v0.0.272-win-x64.zip",
+      "url": "https://gitcode.com/wendao-ai/wendao-ai-updates/releases/download/v0.0.272/ContentWorkbench-v0.0.272-win-x64.zip",
+      "size": 53127856,
+      "sha256": "6928cca337dd560d48dee3740212e1d945b9678b515a763e01c687fd8f560655"
+    },
+    "windows/arm64": {
+      "format": "zip",
+      "fileName": "ContentWorkbench-v0.0.272-win-arm64.zip",
+      "url": "https://gitcode.com/wendao-ai/wendao-ai-updates/releases/download/v0.0.272/ContentWorkbench-v0.0.272-win-arm64.zip",
+      "size": 49313367,
+      "sha256": "88eaeb443864298494fcb6c42567f337ff8b7fd21e95e673a39ad46b9ace0af4"
+    }
+  },
+  "installers": {
+    "windows/amd64": {
+      "format": "exe",
+      "fileName": "ContentWorkbench-v0.0.272-win-x64.exe",
+      "url": "https://gitcode.com/wendao-ai/wendao-ai-updates/releases/download/v0.0.272/ContentWorkbench-v0.0.272-win-x64.exe",
+      "size": 65218900,
+      "sha256": "5aa01e2c965ba844cbe8506810213c9b90c1fb122d1a3ba5276a2233809847f4"
+    },
+    "windows/arm64": {
+      "format": "exe",
+      "fileName": "ContentWorkbench-v0.0.272-win-arm64.exe",
+      "url": "https://gitcode.com/wendao-ai/wendao-ai-updates/releases/download/v0.0.272/ContentWorkbench-v0.0.272-win-arm64.exe",
+      "size": 60506877,
+      "sha256": "60043b273283d5079a8f48d25e3941de5abb3840494232d3ec0752866d0ae518"
+    }
+  },
+  "browserExtensions": {
+    "version": "0.1.9",
+    "minimumChromiumVersion": "116",
+    "packages": {
+      "chrome": {
+        "fileName": "wendao-ai-browser-ext-v0.1.9-chrome.zip",
+        "url": "https://gitcode.com/wendao-ai/wendao-ai-updates/releases/download/browser-extension-v0.1.9/wendao-ai-browser-ext-v0.1.9-chrome.zip",
+        "size": 572056,
+        "sha256": "ea22bc5819c7fef4336502de353eda01c8bf218f769e8670824c9121c58f48de"
+      },
+      "edge": {
+        "fileName": "wendao-ai-browser-ext-v0.1.9-edge.zip",
+        "url": "https://gitcode.com/wendao-ai/wendao-ai-updates/releases/download/browser-extension-v0.1.9/wendao-ai-browser-ext-v0.1.9-edge.zip",
+        "size": 572056,
+        "sha256": "ea22bc5819c7fef4336502de353eda01c8bf218f769e8670824c9121c58f48de"
+      }
+    }
+  }
+}
