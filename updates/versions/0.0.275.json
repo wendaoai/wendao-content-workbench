@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 2,
+  "product": "wendao-ai",
+  "channel": "stable",
+  "version": "0.0.275",
+  "publishedAt": "2026-12-24T15:29:54Z",
+  "releaseNotes": [
+    "新增：新增 Dots 免费模型渠道插件，支持管理 API 密钥池、查看请求用量，并将 Dots 文本和图像理解模型导入狐文。",
+    "新增：新增可复用的狐文品牌插件离线落地页并率先接入微头条爆款知识库：当用户在浏览器直接打开解压后的 panel.html 或旧版宿主缺少常驻服务桥接时，展示宣纸暖金与曜石暗黑双主题品牌落地页、无需解压的三步 ZIP 导入引导、狐文官网桌面端下载入口与插件核心能力交互预览，打包时自动内联墨言立绘确保离线完整呈现。",
+    "优化：优化「更多」功能菜单中的「素材与运营」布局：将产品、模特、场景和图片模板收敛到「资源库」全宽复合卡片的底部快捷管理入口，并区分下方「工具与运营」分组；保留全局搜索（Cmd/Ctrl+K）一步直达对应管理页与精确高亮态，同步中英文与主题适配。",
+    "优化：全部作品滚近列表底部时自动加载下一页，已加载作品可向上滚动查看。加载失败可在原处重试，旧页码链接仍可打开。",
+    "优化：升级资源库浏览和文章选图体验，支持素材分组、批量管理、大图预览、裁剪压缩和本地批量上传，上传时可复用相同原件或从回收站恢复。",
+    "优化：发起资源包下载或本地导入后自动弹出统一进度弹框，支持后台继续、全部取消、失败分包重试与桌面端多 ZIP 批量保存；修复多行显示排队中遮挡当前进度、校验导入阶段进度条消失、下载中心资源包字节显示异常及排队耗时计入超时的问题。",
+    "优化：启动时显示事件手册和写作模板的升级进度，调整今日工作台的资产概览，并改进模型选择与调用失败提示。",
+    "优化：更新内容助手的写作配方、联网检索、润色进度和版本结果样式。润色完成后显示已保存状态，取消可选润色时保留正文和任务入口。",
+    "优化：画布、文章编辑和素材工作区等入口统一支持从资源库选择或上传素材。公众号草稿推送会提示图片检查、账号连接等阻塞原因。陪伴助手可从资料库发起提问，也可换模型重试回复。AI 服务支持按名称搜索和按能力筛选，联网搜索设置集中展示引擎、凭据和额度。",
+    "优化：画布列表改用双栏画廊，支持折叠项目栏、切换密度和按平台浏览。横图和竖图按各自比例展示，无封面时显示平台预览。批量移入项目、修改分类、导出和删除集中在同一工具栏，取消选择后保留当前页。同步更新项目、模板菜单和中英文新建分类弹框。",
+    "优化：简化服务商选择、模型发现与配置流程，优化中转凭据粘贴导入。服务未提供模型列表时，可以使用已配置的文本模型测试连接。",
+    "优化：统一工作台状态提示。作品列表的空白、筛选无结果、加载和失败提示在列表内居中显示，筛选可逐项移除。图文设计空态可直接新建画布，读取失败可查看技术详情并前往问题诊断。",
+    "优化：账号矩阵按当前平台提供扫码添加。公众号、小红书、今日头条、知乎和百家号统一在独立浏览器中登录，扫码失败可转为手动新增。小红书和今日头条加密保存登录会话，公众号建档后可直接配置发布凭据。",
+    "优化：重整违禁词检测与 AI 痕迹检测设置，修正腾讯朱雀官方体验的额度和占比。固定渠道配置的保存与取消按钮，支持保存前撤回默认渠道选择，并补齐英文界面。",
+    "优化：重新布局发布弹框，将发布平台、账号和方式集中在同一区域，在顶部显示连接状态与推送通道。发布预览支持切换信息流与正文视图，并可选用浅色或当前主题。",
+    "修复：仅输入短热点且未匹配到参考观点时，写作页会提示可沿用已匹配的模板直接起稿。切口留空时，起稿会根据当前素材提炼观察角度。",
+    "修复：修复上传图片模板后预览遮住行业、标签和说明字段的问题，保留本机文件与资源库上传入口。",
+    "修复：修复事件手册按粗粒度原型串题与单字/泛词误召回问题，改为与模板库一致的唯一主赛道或「跨赛道通用」归属并展示详情占比徽标；同时在采集、自动拆解、模板库、原料默认列表与今日工作台全面隔离已停用赛道，升级启动后自动完成存量手册与跨赛道通用模板的零 AI 净化。",
+    "修复：修复免检测直接润色的分块与正文定位。小标题和随后的正文一起分块，分块可定位回编辑器，部分采纳后可继续处理同一批候选中的剩余改写。",
+    "修复：修复宽窗口中输入框向右偏移的问题，使输入框与行业栏和对话内容左对齐。",
+    "修复：修复影音素材工作区加入「资源库图片」后顶部导入按钮分散错位的问题，以及统一「资源与上传」弹框在窄桌面宽度且包含本机直选按钮时筛选栏折行导致的工具栏错位。",
+    "修复：修复微头条知识库模型重新启用后仍受冷却影响的问题，以及快速重开资源包进度弹框时遮罩可能挡住内容的问题。账号扫码弹框的关闭按钮统一使用明确的无障碍名称。",
+    "修复：修复统一资源选择与上传弹框在窄窗口下的筛选栏右侧裁切和侧栏计数折行问题，补齐英文界面文案并优化按钮措辞。",
+    "修复：完善多平台榜单空态与报错态引导，将完整吉祥物空态展示在卡片上半视觉区并提供放宽时间、切换榜单、展开筛选、恢复默认筛选与重新连接账号等一键动作，同时修复沙箱插件初始化后吉祥物地址未刷新导致空态图标隐藏的问题。",
+    "修复：官方模型缺少本机额度记录时明确显示不可用，并区分额度读取失败。搜索和检测继续显示各自的余额。",
+    "修复：首页、文章助手和内容检测默认使用「狐文 · 深度降疑似」。从初稿到文章助手均支持逐块润色，可查看各块进度和改写对比。更新全文去 AI 味规则，减少相邻段落使用相同句式，并补改仍有疑似特征的段落。"
+  ],
+  "policy": {
+    "minimumSupportedVersion": "",
+    "allowSkip": true,
+    "remindAfterHours": 24,
+    "reason": ""
+  },
+  "supportedPlatforms": [
+    "macos/amd64",
+    "macos/arm64",
+    "windows/amd64",
+    "windows/arm64"
+  ],
+  "packages": {
+    "macos/arm64": {
+      "format": "dmg",
+      "fileName": "ContentWorkbench-v0.0.275-mac-arm64.dmg",
+      "url": "https://gitcode.com/wendao-ai/wendao-ai-updates/releases/download/v0.0.275/ContentWorkbench-v0.0.275-mac-arm64.dmg",
+      "size": 38073976,
+      "sha256": "98a400da42919e604fb48e0571ef0f39399b95bb417a44a7ee21172fa5d5d87c"
+    },
+    "macos/amd64": {
+      "format": "dmg",
+      "fileName": "ContentWorkbench-v0.0.275-mac-x64.dmg",
+      "url": "https://gitcode.com/wendao-ai/wendao-ai-updates/releases/download/v0.0.275/ContentWorkbench-v0.0.275-mac-x64.dmg",
+      "size": 42946353,
+      "sha256": "8da2e4a3ecdc89e88615383ae736a651600ecf4ec681a69180a507c29304b2fa"
+    },
+    "windows/amd64": {
+      "format": "zip",
+      "fileName": "ContentWorkbench-v0.0.275-win-x64.zip",
+      "url": "https://gitcode.com/wendao-ai/wendao-ai-updates/releases/download/v0.0.275/ContentWorkbench-v0.0.275-win-x64.zip",
+      "size": 53449465,
+      "sha256": "670a6b05c37a6b7a39679bf561c9704961aec9bea809271fe7e22147401114b7"
+    },
+    "windows/arm64": {
+      "format": "zip",
+      "fileName": "ContentWorkbench-v0.0.275-win-arm64.zip",
+      "url": "https://gitcode.com/wendao-ai/wendao-ai-updates/releases/download/v0.0.275/ContentWorkbench-v0.0.275-win-arm64.zip",
+      "size": 49641596,
+      "sha256": "fb51cf86580cecf1d3ce7a07fbf451c7bb893db297e5288d73cd86d6ce9852c4"
+    }
+  },
+  "installers": {
+    "windows/amd64": {
+      "format": "exe",
+      "fileName": "ContentWorkbench-v0.0.275-win-x64.exe",
+      "url": "https://gitcode.com/wendao-ai/wendao-ai-updates/releases/download/v0.0.275/ContentWorkbench-v0.0.275-win-x64.exe",
+      "size": 65540509,
+      "sha256": "eee864dd1eaabacb27860bdc45054937b1cd60f41c389c464e3f6d1812753aa3"
+    },
+    "windows/arm64": {
+      "format": "exe",
+      "fileName": "ContentWorkbench-v0.0.275-win-arm64.exe",
+      "url": "https://gitcode.com/wendao-ai/wendao-ai-updates/releases/download/v0.0.275/ContentWorkbench-v0.0.275-win-arm64.exe",
+      "size": 60835106,
+      "sha256": "8a850ac813201476aa96242944ccede22a9c4e4467df425fb22a5d89e92cfaf3"
+    }
+  },
+  "browserExtensions": {
+    "version": "0.1.9",
+    "minimumChromiumVersion": "116",
+    "packages": {
+      "chrome": {
+        "fileName": "wendao-ai-browser-ext-v0.1.9-chrome.zip",
+        "url": "https://gitcode.com/wendao-ai/wendao-ai-updates/releases/download/browser-extension-v0.1.9/wendao-ai-browser-ext-v0.1.9-chrome.zip",
+        "size": 572056,
+        "sha256": "ea22bc5819c7fef4336502de353eda01c8bf218f769e8670824c9121c58f48de"
+      },
+      "edge": {
+        "fileName": "wendao-ai-browser-ext-v0.1.9-edge.zip",
+        "url": "https://gitcode.com/wendao-ai/wendao-ai-updates/releases/download/browser-extension-v0.1.9/wendao-ai-browser-ext-v0.1.9-edge.zip",
+        "size": 572056,
+        "sha256": "ea22bc5819c7fef4336502de353eda01c8bf218f769e8670824c9121c58f48de"
+      }
+    }
+  }
+}
