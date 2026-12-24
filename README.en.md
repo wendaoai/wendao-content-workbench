@@ -4,9 +4,9 @@
 
 # Huwen · 狐文
 
-**AI Writing and Smart Formatting for WeChat Official Accounts, plus Xiaohongshu Content Creation**
+**Multi-Platform AI Writing, Viral Breakdown, De-AI Refinement, Smart Formatting & Visual/Video Creation Workbench**
 
-A local-first desktop AI writing & content operations workbench for creators and content teams (macOS & Windows).
+A local-first desktop workbench for WeChat Official Accounts, Toutiao long-form articles, Weitoutiao, Xiaohongshu, Zhihu, and multi-account creators (macOS & Windows).
 
 [简体中文](./README.md) | **English**
 
@@ -29,7 +29,7 @@ A local-first desktop AI writing & content operations workbench for creators and
 
 ![Huwen v0.0.261 Creator Workbench showing platforms, writing skills, model selection, and saved topics](assets/screens/v261-en-home.webp)
 
-> All interface screenshots on this page are captured directly from **v0.0.236** in English UI mode. Click any image to view full size.
+> Screenshots on this page come from **v0.0.261** (with the AI Detection workspace from **v0.0.236**). Feature descriptions reflect the latest release and official desktop plugins.
 
 [Workflow in English](https://www.asfop.top/en/#workflow) · [中文创作流程](https://www.asfop.top/#workflow)
 
@@ -39,78 +39,85 @@ A local-first desktop AI writing & content operations workbench for creators and
 
 | Pillar | Highlights |
 | --- | --- |
-| **Local-First & Under Your Control** | Built as a native desktop app with Wails, GoFrame, and SQLite. Drafts, version history, knowledge bases, media assets, and canvas projects stay on your machine. |
-| **End-to-End Content Studio** | Go from trend discovery, skill-driven drafting, section-by-section refinement, and smart formatting to Xiaohongshu visual posts, editable multi-page posters, Infinite Canvas, Layer Motion, and video editing. |
-| **Bring Your Own Models** | Connect DeepSeek, OpenAI, Claude, Gemini, or any OpenAI-compatible gateway, browse the built-in **OpenRouter free model catalog**, or start with available trial quotas. |
-| **Native Bilingual Desktop** | Switch between English and Simplified Chinese directly from the top toolbar—workspace views, canvases, window titles, and native desktop menus update together. |
+| **Multi-Platform Creator Workflow** | Built for **WeChat Official Accounts (articles & image posts), Toutiao long-form articles, Weitoutiao, Xiaohongshu visual notes, Zhihu, Baijiahao, and Weibo reference workflows**, plus a configurable 19-platform Account Matrix. |
+| **Local-First & Multi-Tab Desktop** | Native desktop app powered by Wails v2, GoFrame v2, React 19, and SQLite. Drafts, knowledge bases, version history, media assets, and canvas projects stay on your machine, with up to 8 concurrent workspace tabs in one window. |
+| **Research, Breakdown & Series Intelligence** | Combine platform hotboards, RSS/Atom feeds, two-stage creator subscription inboxes (including WeRead sync for WeChat history), viral breakdowns, Series trend fission, and the official **Weitoutiao Viral Knowledge Base** plugin. |
+| **Bring Your Own Models & Plugin Ecosystem** | Connect DeepSeek, OpenAI, Claude, Gemini, OpenRouter, or custom gateways directly—or install official v4 desktop plugins for cloud model providers, research feeds, search engines, theme packs, and external MCP tools. |
 
 ---
 
-## Six Steps from Spark to Delivery
+## End-to-End Content Workflow
 
 | Step | Stage | What You Can Do |
 | :---: | --- | --- |
-| **01** | **Discover** | Scan an 8-category desktop news feed, platform rankings, trend charts, RSS/Atom feeds, and account samples to lock in strong angles. |
-| **02** | **Draft** | Pick platform, account, model, and writing skill on the Home Composer; attach local knowledge docs and optional web search to generate drafts. |
-| **03** | **Refine** | Run two-stage per-block streaming refinement (*Expression Cleanup* and *Natural Expression*), plus on-demand AI detection, quality review, and prohibited-word checks. |
-| **04** | **Format & Visuals** | Edit Markdown beside live formatted themes, then branch the same piece into Xiaohongshu visual cards, knowledge cards, and editable multi-page posters. |
-| **05** | **Canvas & Motion** | Organize reference images and product marketing sets on Infinite Canvas, iterate visuals in Image Studio, and extend into Layer Motion graphics and video timelines. |
-| **06** | **Matrix & Deliver** | Manage accounts, series, and publishing status in Account Matrix; automate scheduled draft prep (`Asia/Shanghai`), push drafts, hand off via browser extension, or export offline. |
+| **01** | **Discover & Research** | Track platform hotboards, multi-source event radar, marketing calendars, RSS/Atom feeds, creator subscription inboxes, and multi-platform viral rankings. |
+| **02** | **Draft & Reference** | Select WeChat, Toutiao long-form, Weitoutiao, or Xiaohongshu on the Home Composer; attach `@` knowledge base notes, images, and web search, or start a four-platform Reference Creation workflow (WeChat / Toutiao / Xiaohongshu / Weibo) or blank article. |
+| **03** | **Title, Review & Refine** | Iterate headlines in the standalone **Title Studio**, run a configurable **Multi-Role Review Panel**, apply per-block De-AI refinement (*Expression Cleanup*, *Natural Expression*, *Deep De-AI*), and run Tencent Zhuque AI detection, content rule scans, and prohibited-word checks. |
+| **04** | **Format & Visuals** | Preview 40+ WeChat themes (with LAN phone QR preview), branch into Xiaohongshu visual notes & Note Plans, knowledge cards, multi-page editable posters, and WeChat/Douyin sticker packs. |
+| **05** | **Canvas & Video** | Organize visual assets, product marketing sets, and multi-version image nodes on Infinite Canvas; turn articles or PDF/PPTX documents into editable motion videos, edit multi-track timelines in Media Studio, or direct 3D scenes. |
+| **06** | **Matrix & Handoff** | Manage multi-platform accounts with QR onboarding, schedule recurring drafts (`Asia/Shanghai`), push WeChat/Toutiao/Weitoutiao drafts, hand off via the Browser Publish Assistant, and track WeChat ad revenue. |
 
 ---
 
-### 01 · Hotspots, News Feeds & Topic Planning
+### 01 · Multi-Platform Writing, Reference Creation & Series Fission
 
-Aggregate an 8-category desktop news stream, platform rankings, hourly trend charts, marketing calendars, and RSS/Atom subscriptions with multi-source deduplication and bookmarks. Pair topic discovery with account analysis and send selected angles straight into writing.
+Switch natively on the Home Composer between **WeChat Official Account articles/image posts, Toutiao long-form articles, Weitoutiao micro-posts, and Xiaohongshu notes**, automatically matching built-in writing and title skills (*Huwen General Writing*, *Huwen Toutiao Article*, *Huwen Weitoutiao*, and Toutiao/WeChat title skills)—or open a blank article without AI.
 
-> [Hotspots & Topic Discovery](https://www.asfop.top/en/features/topic-planning/) · [Learning Library](https://www.asfop.top/en/features/learning-library/)
+- **Context & Web Research**: Type `@` in the composer to search and attach local Knowledge Base and Reference Library note cards, batch-toggle images between AI vision reading and direct illustration, and enable web search (Alibaba Cloud, Bing, SearXNG, or Tencent Cloud Yuanbao plugin) with preserved citations.
+- **Four-Platform Reference Workflows**: Import benchmark articles or posts from **WeChat, Toutiao, Xiaohongshu, Weibo, or Xiumi** to extract structure, visual styling, and source imagery for guided creation.
+- **Series Workspace & Trend Fission**: Maintain per-series personas, writing/avoidance rules, entity dossiers, quote banks, and opening formulas. Batch-analyze benchmark hits in the background, compare hits against misses, and branch one trending topic into multiple ready-to-write angles.
 
-![Huwen v0.0.261 Trends and Topics showing section filters, reporting trends, and event clusters](assets/screens/v261-en-hotspots.webp)
-
----
-
-### 02 · Skill-Driven Drafting, Web Search & Custom Skills
-
-Start from a topic with attached references, links, images, or knowledge base notes, and toggle web search when you need live sources preserved alongside your draft. Built-in general writing splits commentary, storytelling, tutorials, and long-material rewrites into inspectable reference cards.
-
-Import your own **custom writing skills from a ZIP archive or local folder**, manage and edit them in the Skills Library, and choose specialized tracks for video narration, short-video scripts, e-commerce marketing, social notes, and private-domain operations.
-
-> [AI Article Writing](https://www.asfop.top/en/features/ai-writing/) · [Creation Templates & Skills](https://www.asfop.top/en/features/creation-templates/) · [Series Writing](https://www.asfop.top/en/features/series-writing/)
-
-![Huwen v0.0.261 Skill Management showing the built-in catalog, use filters, and skill details](assets/screens/v261-en-skills.webp)
-
----
-
-### 03 · Section-by-Section Refinement, AI Detection & Compliance Checks
-
-- **Two-Stage Block Refinement**: *Expression Cleanup* removes repetitive recaps and boilerplate phrasing first, followed by *Natural Expression* concurrent streaming per block—with side-by-side diffs, pause/resume, and manual adoption.
-- **Independent Detection & Quality Review**: Run Tencent Zhuque AI content detection on demand (inside an article or in the standalone workspace via paste / TXT / Markdown import) to inspect segment classifications, alongside a separate Quality Review with rubric scores, quotes, and editorial suggestions. Neither promises fixed human percentages or overwrites drafts without approval.
-- **Prohibited-Word Check**: Run local compliance checks on WeChat and Xiaohongshu drafts with inline replacement previews, undo support, custom personal lexicons, and optional third-party re-checks.
-
-> [Section Refinement](https://www.asfop.top/en/features/article-rewrite/) · [AI Content Detection](https://www.asfop.top/en/features/ai-detection/) · [Quality Review](https://www.asfop.top/en/features/quality-review/) · [Content Checks](https://www.asfop.top/en/features/content-checks/)
-
-![Huwen v0.0.236 AI Detection and Section Refinement: segment inspection and per-block polishing](assets/screens/v236-en-ai-detection.webp)
-
----
-
-### 04 · Smart Formatting, Xiaohongshu Visuals & Editable Posters
-
-Edit Markdown on the left while previewing formatted WeChat Official Account themes on the right. Copy rich text, export self-contained HTML with images, or hand off to WeChat draft flows.
-
-Turn any draft into **Xiaohongshu visual notes**, **knowledge cards**, and **multi-page editable posters** using the shared multi-page layer editor—complete with guides, snapping, format painter, undo/redo, and editable text, images, charts, tables, and QR codes. Export as PNG, JPG, PDF, long scrolling images, or 9-grid sets.
-
-> [Smart Formatting](https://www.asfop.top/en/features/wechat-layout/) · [Xiaohongshu Visuals](https://www.asfop.top/en/features/xiaohongshu/) · [Multi-Page Posters](https://www.asfop.top/en/features/multi-page-posters/) · [Card Studio](https://www.asfop.top/en/features/card-maker/)
+> [AI Article Writing](https://www.asfop.top/en/features/ai-writing/) · [Series Writing](https://www.asfop.top/en/features/series-writing/) · [Creation Templates & Skills](https://www.asfop.top/en/features/creation-templates/)
 
 ![Huwen v0.0.261 article editor with the source on the left and live preview on the right](assets/screens/v261-en-editor.webp)
 
 ---
 
-### 05 · Infinite Canvas & AI Image Studio
+### 02 · Weitoutiao Viral Knowledge Base (Official Plugin)
 
-- **Infinite Canvas**: Organize articles, visual references, creative plans, product marketing sets, and multi-page posters by platform and project. Trace every asset back to its source and save proven node graphs as versioned workflow templates.
-- **AI Image Studio**: Paste reference images directly into multi-turn conversational image generation, track task history and retries, batch-compress images locally with Smart Compression, and create AI stickers or HD wallpapers.
+Available via **Resource Market → Plugins** (`huwen.weitoutiao-kb`, v4 desktop plugin with background daemon), purpose-built for Weitoutiao and short-form creator workflows:
 
-> [Infinite Canvas](https://www.asfop.top/en/features/canvas/) · [AI Image Studio](https://www.asfop.top/en/features/image-studio/) · [Product Image Sets](https://www.asfop.top/en/features/product-images/) · [Stickers](https://www.asfop.top/en/features/stickers/) · [Wallpapers](https://www.asfop.top/en/features/wallpaper/)
+- **Multi-Platform Rankings & Auto-Collection Strategies**: Browse 5 ranking boards (Hot Topics, All-Platform Viral, Low-Follower Viral, Featured Picks, and Creator Rankings) across **Toutiao, Baijiahao, Weibo, Xiaohongshu, Bilibili, and Kuaishou**. Save filter presets as scheduled or smart-frequency strategies with deduplication and 72-hour observation-pool promotion.
+- **9-Dimension Viral Breakdown & Continuous Learning**: Background queues dissect viral hits into structural skeletons, hook techniques, slot-based opening templates, structural templates, 3-stage **Event Handbooks** (outbreak / debate / follow-up), and niche profiles, with sampling QA and legacy database migration.
+- **Smart Writing Workbench & Model Failover**: Auto-prepared daily topics, manual trend writing, article repurposing, one-click web research, Toutiao top-comment analysis, knowledge recipe matching, 3 draft styles, opening scoring with similarity warnings, fact verification, and one-click saving to Huwen Weitoutiao drafts. Splits fast/strong models with automatic multi-model fallback, cooldown recovery, token usage billing, and hot SQLite backups.
+
+---
+
+### 03 · Hotspots, Knowledge Base & Multi-Platform Creator Subscriptions
+
+Aggregate platform hotboards (with niche, keyword, and exclusion filters), multi-source Event Radar with timelines and trend charts, marketing calendars, RSS/Atom feeds, Creation Canhot ranking imports, and the NewsBing plugin.
+
+- **Unified Knowledge Base & Reference Library**: Browse by list, gallery, or timeline across nested personal folders and series libraries. Includes cross-library search dialogs, local folder sync, SQLite FTS5 hybrid search, optional vector semantic search/reranking, read-only IMA knowledge base binding, PDF page/OCR indexing, and on-demand local Whisper transcription for videos.
+- **Creator Subscriptions & WeRead Sync**: Paste shared links or snippets from **WeChat, Toutiao, Xiaohongshu (with nested comments), Douyin, Bilibili, YouTube, and WeChat Channels** (via Yuanbao QR login). Follow creators in a two-stage subscription inbox (titles first, fetch full text or auto-breakdown on demand), and connect **WeRead via QR code** to sync historical WeChat Official Account articles with original/dark/plain-text reading modes.
+
+> [Hotspots & Topic Discovery](https://www.asfop.top/en/features/topic-planning/) · [Assets & Knowledge Base](https://www.asfop.top/en/features/assets-knowledge/)
+
+![Huwen v0.0.261 Trends and Topics showing section filters, reporting trends, and event clusters](assets/screens/v261-en-hotspots.webp)
+
+---
+
+### 04 · Title Studio, Multi-Role Review, De-AI Refinement & Compliance
+
+- **Standalone Title Studio & Multi-Role Review Panel**: Refine titles across turns with platform-specific skills, or run a configurable review panel (reader, challenger, responder, chief editor) whose paragraph-anchored suggestions can be accepted, dismissed, or queried before saving as a new version.
+- **Standalone AI Detection & Direct Polishing**: Paste text or import **TXT, Markdown, Word (DOCX), HTML, or text-layer PDF** to run Tencent Zhuque AI detection on demand—or run direct block/full-article polishing without detection first. Edit flagged segments in place, track per-block score deltas, and restore better versions if a rewrite rebounds.
+- **Three Built-In De-AI Skills & Compliance Checks**: Combine *Expression Cleanup*, *Natural Expression*, and *Deep De-AI* for stubborn flagged paragraphs, alongside independent Quality Review, local Content Rule / Recommendation Risk checks with a manual pre-publish checklist, and local/third-party prohibited-word checks. Neither polishing nor detection guarantees fixed human rates.
+
+> [Section Refinement](https://www.asfop.top/en/features/article-rewrite/) · [AI Content Detection](https://www.asfop.top/en/features/ai-detection/) · [Quality Review](https://www.asfop.top/en/features/quality-review/) · [Content Checks](https://www.asfop.top/en/features/content-checks/)
+
+![Huwen v0.0.236 AI Detection and Section Refinement: segment inspection and per-block polishing](assets/screens/v236-en-ai-detection.webp)
+
+![Huwen v0.0.261 Skill Management showing the built-in catalog, use filters, and skill details](assets/screens/v261-en-skills.webp)
+
+---
+
+### 05 · Smart Formatting, Xiaohongshu Visuals, Infinite Canvas & Video
+
+- **WeChat Smart Formatting & Phone QR Preview**: Apply 40+ curated themes (including subtle paper textures and lightweight motion) or custom imported templates, compare multi-round random trios, fine-tune with AI, and scan a LAN QR code to preview formatted posts on your phone.
+- **Xiaohongshu Notes, Editable Posters & Unified Layer Editor**: Turn drafts into Xiaohongshu visual notes via step-by-step **Note Plans**, use the Xiaohongshu Long-Text Layout plugin, or design knowledge cards, handwritten pages, and multi-page posters with editable text, images, charts, tables, QR codes, guides, and PNG/JPG/PDF/long-image/9-grid export.
+- **Infinite Canvas & AI Image Studio**: Manage projects in a dual-pane gallery with multi-version image nodes, reusable workflow templates, physical-scale-aware Product / Model / Scene / Image Template asset libraries, AI stickers (WeChat & Douyin specs), HD wallpapers, and the **Image to Live Photo** plugin.
+- **Video Creation, Document-to-Video & Media Studio**: Convert articles or **PDF/PPTX decks** (with scanned-page recognition and editable chart/flowchart shots) into native motion videos (sketch, sand-art, warm-gold cards, black-red fast cut, gold-line reveal) and refine storyboards on Infinite Canvas. Media Studio (Beta) adds multi-track timeline editing, AI upscaling, local Eagle search, consistent characters, authorized voice cloning, 3D Director Stage, and Infographic Series.
+
+> [Smart Formatting](https://www.asfop.top/en/features/wechat-layout/) · [Xiaohongshu Visuals](https://www.asfop.top/en/features/xiaohongshu/) · [Infinite Canvas](https://www.asfop.top/en/features/canvas/) · [AI Image Studio](https://www.asfop.top/en/features/image-studio/) · [Layer Motion & Video](https://www.asfop.top/en/features/motion-graphics/)
 
 ![Huwen v0.0.261 Infinite Canvas project list organized by platform](assets/screens/v261-en-canvas-poster.webp)
 
@@ -118,53 +125,37 @@ Turn any draft into **Xiaohongshu visual notes**, **knowledge cards**, and **mul
 
 ---
 
-### 06 · Account Matrix, Scheduled Prep & Publishing Handoff
+### 06 · Account Matrix, Multi-Platform Handoff & Plugin Ecosystem
 
-Manage WeChat Official Accounts, Xiaohongshu, Toutiao, and other platform accounts in one redesigned Account Matrix—filter by platform, inspect linked series and login/publishing status, and configure WeChat connections directly inside the account drawer.
+Manage accounts across a configurable **19-platform catalog** (WeChat Official Accounts, Toutiao, Xiaohongshu, Zhihu, Baijiahao, Weibo, Bilibili, Douyin, Kuaishou, WeChat Channels, CSDN, Juejin, and more) with Excel/clipboard batch import, WeChat public search, QR onboarding for **WeChat, Xiaohongshu, Toutiao, Zhihu, and Baijiahao**, scheduled draft creation (`Asia/Shanghai`), and WeChat traffic ad-revenue reports.
 
-- **Scheduled Creation**: Configure recurring draft schedules (aligned to `Asia/Shanghai` time) so drafts are generated automatically into your library, ready for human review and publishing.
-- **Flexible Delivery**: Export illustrated HTML, clean Markdown, PNG cards, and PDFs through the unified Download Center, push drafts to connected WeChat accounts, or hand off content via the browser Publish Assistant.
+- **Draft Push & Browser Publish Assistant**: Push WeChat drafts via direct or relay channels with pre-push image compression; sign into Toutiao via QR to push Toutiao articles and Weitoutiao drafts; use the **Chrome / Edge / Firefox Publish Assistant** to fill editors for **WeChat, Toutiao long-form, Weitoutiao, Zhihu, and Xiaohongshu personal notes**, assist WeChat/Douyin sticker submission, and collect product info from Xiaohongshu/Taobao/Tmall/Pinduoduo. The extension never auto-logs in or clicks publish—final confirmation always stays with the author.
+- **Desktop Plugins v4, Plugin Studio & MCP**: Install official plugins or local ZIPs for content workflows, cloud model channels (Qiniu, SiliconFlow, Alibaba Bailian, Tencent TokenHub, UCloud, Gemini Relay, Codex Relay, Agnes, Dots), Yuanbao web search, theme packs, and startup animations. Build and hot-reload custom plugins in **Plugin Studio** (or generate and test them via Companion chat), and connect external **MCP tools (MCP Client)**.
 
-> [Account Matrix & Operations](https://www.asfop.top/en/features/account-operations/) · [Scheduled Creation](https://www.asfop.top/en/features/scheduled-writing/) · [Draft Push & Handoff](https://www.asfop.top/en/features/publishing/) · [Export & Download Center](https://www.asfop.top/en/features/export-download/)
+> [Account Matrix & Operations](https://www.asfop.top/en/features/account-operations/) · [Draft Push & Handoff](https://www.asfop.top/en/features/publishing/) · [Scheduled Creation](https://www.asfop.top/en/features/scheduled-writing/) · [Companion Assistant](https://www.asfop.top/en/features/companion/)
 
 ![Huwen v0.0.261 account matrix showing sample accounts, linked series, and sign-in status](assets/screens/v261-en-accounts.webp)
 
 ---
 
-## More Creative & Production Capabilities
+## More Capabilities
 
 <details>
-<summary><strong>AI Companion & Native Agent Workflows</strong></summary>
+<summary><strong>Companion Assistant, Native Agent & Open Interfaces</strong></summary>
 
-- **Dedicated Companion Chat**: Search public web pages, read articles, look up workspace materials, create real drafts, refine copy with chosen skills, generate new images from chat assets, and jump straight into the layer editor to adjust covers.
-- **Direct Motion & Video Creation**: Generate editable native motion projects, sand-art animations, and MP4 exports from articles, prompts, or images, or invoke configured cloud video providers—with full task and asset links preserved across refreshes.
-- **Native Agent & Open Interfaces**: Plan productions, assist timeline edits, and run expert critiques with preview-before-apply confirmation. Exposes HTTP, CLI, and MCP interfaces with resumable task receipts.
-
-> [Explore Companion Assistant](https://www.asfop.top/en/features/companion/)
+- **Docked Assistant & Companion Chat**: Search public web pages, inspect workspace knowledge and series context, create real drafts, mount writing skills with `@`, manage accounts/series, generate images and edit covers in the layer editor, create motion/cloud video tasks, and draft/test desktop plugins inside chat.
+- **Native Agent & Open Interfaces**: Preview production plans, timeline edits, and expert critiques before applying; exposes HTTP, CLI, and MCP interfaces with resumable task receipts.
 
 </details>
 
 <details>
-<summary><strong>Layer Motion, Media Studio, PDF/PPTX-to-Video & 3D Director Stage</strong></summary>
+<summary><strong>Resource Market, On-Demand Engines & Local Utilities</strong></summary>
 
-- **Article & Document-to-Video**: Convert articles or **PDF/PPTX material workspaces** (preserving original files, per-page text, images, and OCR for scanned pages) into editable video projects—including editable **trend chart and decision flowchart shots** with independent landscape/portrait variants. Includes hand-drawn pen explainer, warm-gold product showcase, modular collage, documentary, sand-art story, and gold-line reveal styles.
-- **Layer Motion Editor**: Edit scenes, typography, images, keyframes, audio tracks, and subtitles; import Lottie JSON / dotLottie animations; save personal presets and render MP4 in the background.
-- **Media Studio & Timeline Editing**: Connect scripts, storyboards, image/video generation, AI upscaling, and local Eagle asset lookup. The timeline supports trimming, splitting, multi-sequence & compound clips, track mixing, waveforms, color scopes, proxy preview, keyframe curves, SRT re-segmentation, and WebM / WAV / M4A / MP4 export.
-- **Consistent Characters & Voice Cloning**: Reuse character sheets and visual styles across shots; pair with system voices or authorized voice-cloning providers.
-- **3D Director Stage & Infographic Series**: Direct 3D scenes, models, lighting, cameras, skeletal poses, and keyframes with background rendering, or batch-render editable comparison, process, checklist, and chart infographic videos.
+- **Content Library & Portable Bundles**: Scroll-paginated catalog of all articles, visual designs, canvases, HTML files, images, videos, and social copy with version history, Markdown/HTML export, and portable media project ZIPs.
+- **Resource Market & On-Demand Engines**: Browse or download offline ZIP packs for prompts, writing skills, layout/image templates, fonts (Huwen ships without bundled fonts), audio, and Lottie animations. Heavy frontend/runtime engines (PDF parsing, canvas auto-layout, Mermaid, 3D Director Stage, Whisper) download on demand to keep the main installer compact.
+- **Local Toolbox**: Unified Download Center, batch Smart Compression, ZIP/RAR/7z extraction, multi-tab workspace (up to 8 tabs), and Model Usage analytics.
 
-> [Layer Motion & Graphic Video](https://www.asfop.top/en/features/motion-graphics/)
-
-</details>
-
-<details>
-<summary><strong>Local Knowledge Base, Resource Market & Utilities</strong></summary>
-
-- **Content Library & Assets**: Browse all articles, visual designs, canvases, HTML files, images, videos, and social copy in one searchable catalog with version history and portable media project bundles.
-- **Resource Market & Packs**: Browse and install prompts, writing skills, layout/image templates, editable video project packs, on-demand fonts, music/SFX, and Lottie assets—or download standalone ZIP packs for offline import. Huwen ships without bundled font files and defaults to system fonts.
-- **Local Toolbox & Usage Analytics**: Includes local batch Smart Compression, ZIP/RAR/7z extraction, and a Model Usage dashboard tracking calls, tokens, and estimated costs by date, model, and task type.
-
-> [Assets & Knowledge Base](https://www.asfop.top/en/features/assets-knowledge/) · [Content Library](https://www.asfop.top/en/features/content-library/) · [Resource Market](https://www.asfop.top/en/features/resource-center/)
+> [Content Library](https://www.asfop.top/en/features/content-library/) · [Resource Market](https://www.asfop.top/en/features/resource-center/) · [Export & Download Center](https://www.asfop.top/en/features/export-download/)
 
 </details>
 
@@ -174,23 +165,19 @@ Manage WeChat Official Accounts, Xiaohongshu, Toutiao, and other platform accoun
 
 ### 1. Download & Install
 
-Official installers are published across the channels below. Visit the [Official Download Page](https://www.asfop.top/en/#download) to pick your OS and chip architecture:
+Visit the [Official Download Page](https://www.asfop.top/en/#download) or release mirrors to pick your OS and architecture:
 
 | Platform | Architecture | Package | Installation |
 | --- | --- | --- | --- |
-| **macOS** | Apple Silicon (M-series) / Intel (x64) | `.dmg` | Open the DMG and drag **Huwen** into **Applications** |
-| **Windows** | x64 (Intel / AMD) / ARM64 | `.exe` (recommended) or portable `.zip` | Double-click the `.exe` and follow the prompts. The portable `.zip` requires no installation. Extract the full archive and open `狐文.exe` from the extracted folder. |
+| **macOS** | Apple Silicon / Intel (x64) | `.dmg` | Open the DMG and drag **Huwen** into **Applications** |
+| **Windows** | x64 (Intel / AMD) / ARM64 | `.exe` installer, `.msi`, or portable `.zip` | Run `.exe` / `.msi` (preserves user data on uninstall), or extract the portable `.zip` and launch `狐文.exe` |
 
 - **Download Channels**: [Official Site](https://www.asfop.top/en/#download) · [GitHub Releases](https://github.com/wendaoai/wendao-content-workbench/releases/latest) · [GitCode Releases](https://gitcode.com/wendao-ai/wendao-ai-updates/releases) · [Gitee Releases](https://gitee.com/wendaoai/wendao-content-workbench/releases)
-- **macOS First Launch Note**: If a test build without Apple notarization is blocked on first launch, open **System Settings → Privacy & Security**, locate Huwen, and click **Open Anyway**.
+- **macOS First Launch Note**: If an unnotarized test build is blocked on first launch, open **System Settings → Privacy & Security**, locate Huwen, and click **Open Anyway**.
 
 ### 2. Configure AI Services
 
-Open **Settings → AI Services** to connect your preferred models, or begin with available trial quotas:
-
-- **Streamlined Setup**: Verify credentials and fetch available models before saving, auto-recognize relay gateway configs, and inspect default text/image models at a glance.
-- **OpenRouter Free Model Catalog**: Query and pick free models from OpenRouter directly inside settings.
-- **Broad Compatibility**: Supports DeepSeek, OpenAI, Claude, Gemini, and OpenAI-compatible gateways. Usage and billing for text, image, voice, music, video, web search, and external detection follow each provider's rules.
+Open **Settings → AI Services** to connect DeepSeek, OpenAI, Claude, Gemini, OpenRouter, or compatible gateways—or install official cloud-provider model plugins from **Resource Market → Plugins**. Usage, quotas, and billing for models, search, media generation, and external detection follow each provider's terms.
 
 > [Model & Desktop Settings](https://www.asfop.top/en/features/model-settings/)
 
@@ -198,7 +185,7 @@ Open **Settings → AI Services** to connect your preferred models, or begin wit
 
 ### 3. Optional: Browser Publish Assistant
 
-Available for **Chrome, Edge, and Firefox**. Transfers titles, formatted bodies, covers, and images from Huwen into WeChat Official Account, Zhihu, or Xiaohongshu editor pages—removing repetitive copy-pasting. The extension never auto-logs in, auto-saves drafts, or clicks publish; final confirmation always stays with the author.
+Available for **Chrome, Edge, and Firefox** with managed-directory auto-updates. Transfers titles, formatted bodies, covers, and images from Huwen into WeChat Official Account, Toutiao long-form, Weitoutiao, Zhihu, or Xiaohongshu editor pages, and assists WeChat/Douyin sticker submission and product capture.
 
 > [Download Extension & Setup Guide](https://ccnczqdy0ar6.feishu.cn/wiki/H9Jmw1U0Oi9Ylik3jqCcbf9jnGd)
 
@@ -209,12 +196,12 @@ Available for **Chrome, Edge, and Firefox**. Transfers titles, formatted bodies,
 ```text
 Wails v2 Native Desktop App
   ├── Embedded React 19 Bilingual UI (English / 简体中文)
-  ├── Local GoFrame v2 / Go Backend Service
+  ├── Local GoFrame v2 / Go Backend Service + v4 Plugin Host
   └── Local SQLite Database & User Data Directory (content.db / backups / logs / outputs)
 ```
 
-- **Local Storage**: Drafts, assets, version history, knowledge bases, and project files are stored in your system user data directory and persist across app upgrades (backing up the data directory before major upgrades is still recommended).
-- **External Request Boundary**: Data is sent to external providers only when you invoke a configured AI model, web search, third-party detection service, or publishing connector for that specific task.
+- **Local Storage**: Drafts, assets, version history, knowledge bases, and project files are stored in your system user data directory and persist across upgrades (backing up before major upgrades is still recommended).
+- **External Request Boundary**: Data is sent to external providers only when you invoke a configured AI model, web search, third-party detection service, or publishing connector for that task.
 
 ---
 
