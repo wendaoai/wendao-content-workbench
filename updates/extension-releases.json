@@ -1,30 +1,46 @@
 {
   "schemaVersion": 1,
   "product": "wendao-ai-browser-ext",
-  "version": "0.1.17",
-  "releasedAt": "2026-12-15",
-  "releaseUrl": "https://gitcode.com/wendao-ai/wendao-ai-updates/releases/tag/browser-extension-v0.1.17",
+  "version": "0.1.18",
+  "releasedAt": "2026-12-25",
+  "releaseUrl": "https://gitcode.com/wendao-ai/wendao-ai-updates/releases/tag/browser-extension-v0.1.18",
   "packages": {
     "chrome": {
       "browser": "Chrome / Edge",
       "format": "zip",
       "purpose": "install",
-      "fileName": "wendao-ai-browser-ext-0.1.17-chrome.zip",
-      "url": "https://gitcode.com/wendao-ai/wendao-ai-updates/releases/download/browser-extension-v0.1.17/wendao-ai-browser-ext-0.1.17-chrome.zip",
-      "size": 637194,
-      "sha256": "f7625a7bb855d6635aedbe27e56f9789aff1cc33ef32d5ca2be7f3a62a40921a"
+      "fileName": "wendao-ai-browser-ext-0.1.18-chrome.zip",
+      "url": "https://gitcode.com/wendao-ai/wendao-ai-updates/releases/download/browser-extension-v0.1.18/wendao-ai-browser-ext-0.1.18-chrome.zip",
+      "size": 636313,
+      "sha256": "c5ac78cbb4afc4f3480b55a47f6b579337a4a94bc4704fc24f779b7eaa875d50"
     },
     "firefox": {
       "browser": "Firefox",
       "format": "zip",
       "purpose": "temporary-test",
-      "fileName": "wendao-ai-browser-ext-0.1.17-firefox-temporary-test.zip",
-      "url": "https://gitcode.com/wendao-ai/wendao-ai-updates/releases/download/browser-extension-v0.1.17/wendao-ai-browser-ext-0.1.17-firefox-temporary-test.zip",
-      "size": 637229,
-      "sha256": "091678624270794175d5ce4f46387000e7ca96b9b716903a784b04389e4a5ff7"
+      "fileName": "wendao-ai-browser-ext-0.1.18-firefox-temporary-test.zip",
+      "url": "https://gitcode.com/wendao-ai/wendao-ai-updates/releases/download/browser-extension-v0.1.18/wendao-ai-browser-ext-0.1.18-firefox-temporary-test.zip",
+      "size": 636351,
+      "sha256": "3bd9e23a222e7e1b579875b8825b2d89779d4c7fef13226d5ab162f31349dda5"
     }
   },
   "releases": [
+    {
+      "version": "0.1.18",
+      "date": "2026-12-25",
+      "title": {
+        "zh": "批量同步草稿",
+        "en": "Batch draft sync"
+      },
+      "points": {
+        "zh": [
+          "配合狐文 0.0.276，将文章同步至所选平台，并反馈登录、草稿保存和编辑页打开结果。"
+        ],
+        "en": [
+          "With Huwen 0.0.276, sync articles to selected platforms and see sign-in, draft save, and editor status."
+        ]
+      }
+    },
     {
       "version": "0.1.17",
       "date": "2026-12-15",
