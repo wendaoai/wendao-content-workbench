@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 2,
+  "product": "wendao-ai",
+  "channel": "stable",
+  "version": "0.0.276",
+  "publishedAt": "2026-12-25T15:13:01Z",
+  "releaseNotes": [
+    "新增：内容检测支持自动润色风险片段并逐轮复检。运行中可查看进度并手动停止，风险回升时可恢复到检测结果最好的版本。",
+    "新增：文章支持选择多个平台批量同步草稿，并查看各平台的登录、草稿保存和编辑页打开结果。需要支持多平台同步的狐文发布助手。",
+    "新增：新增公开内置「改写图文」「热点借势成稿」技能并接入改写确认与借势成稿流程，采用直通精简提示词、区间字数识别与首行标题自动提取，改写与借势默认关闭联网检索和成稿去 AI 味。",
+    "新增：新增内置技能「狐文 · 朱雀过检」，针对腾讯朱雀检测提供本地特征质检与免费重抽、分级补刀控长以及孤立闭合标点断块自动合并能力，保留「狐文 · 深度降疑似」默认选项并同步补齐中英双语展示。",
+    "新增：新增狐文「首次环境检测与工作区目录设置」弹框及「设置 → 更新与诊断」手动检测入口：纯本地检测系统浏览器（Chrome / Edge）、AI 模型与体验服务、FFmpeg 受控音视频组件、狐文浏览器插件及更多按需组件状态，支持一键安装 FFmpeg、直达下载中心组件页、切换工作台数据目录及绑定知识库本地目录 / Obsidian 仓库，并统一系统诊断中的浏览器与 FFmpeg 口径。",
+    "新增：新增统一「借势」三步工作区（更多 → 创作与灵感 → 借势），支持选题表、知识库、链接、文稿、图片与视频导入及识别正文校对，可结合「我的知识库」笔记/资料引用、常用品牌模板或所属系列定位生成 4 个差异化借势方向卡片，单选后产出可编辑文案并支持原位 AI 优化、去排版、存素材库、导出 Word 及同页借势表历史回溯；同时将原系列「热点裂变」及热榜、知识库中的裂变入口统一收敛到同一借势工作区。",
+    "新增：浏览器发布任务新增草稿结果详情。已结束的任务可归档、恢复或删除，也可按已归档或已结束批量清理。清理任务后仍可核对可能已写入头条的草稿回执。",
+    "新增：首页新增热点借势和改写入口。借势可沿用账号人设生成四个角度，选中后进入文章工作区。改写前可校对来源内容，再选择图文或视频分镜。分镜支持逐行编辑、AI 优化、撤销、存素材库、导出 Excel 和带入视频创作。知识库可把资料直接送入这些流程。",
+    "优化：优化「狐文 · 深度降疑似」的改写提示词与补刀上下文，减少跨段口语套话重复与尾段注水，并避免补刀时重复输出小标题或生硬套句。",
+    "优化：升级「狐文 · 深度降疑似」改写策略与分块轮换口语词池，强化长流淌句、轻书面混搭与等长补刀，提升多轮降疑似通过率并减少相邻块反弹。",
+    "优化：收录中心改为多链接直录和双栏工作区。队列按最近更新时间展示资料标题、封面和上海时间，可在右侧打开资料、导出视频、处理失败和批量维护，也可切换手机、浏览器插件、RSS 和小红书发现通道。",
+    "优化：爆款出稿与开头助手支持微头条、公众号、头条长文和小红书，可分别选择模型和思考强度。补齐评论立场分析、忽略选题和历史任务管理。拆解队列可批量清理短正文并保留去重记录。模板、事件手册、赛道画像和拆解结果可原地编辑，榜单可批量入库，采集策略可克隆或取消巡检，SQLite 备份可恢复和压缩。",
+    "优化：统一技能管理、画布、知识库、资源市场等页面的空态。无数据或筛选无结果时，吉祥物、提示和相关操作在结果区居中显示，清除筛选入口更容易找到。",
+    "优化：补齐爆款原料与各资产视图的来源平台、内容类型与原文外链标识及筛选；清理插件各页与弹框的冗余常驻提示文本并保持中英双语同步；修复浅色主题进度条底槽对比度与短条圆角变形，优化今日工作台「热门赛道分布」为自适应双列 Top 6 展开/收起布局。",
+    "优化：补齐首页热点借势策划与改写链接/文件解析中的进度条和流光骨架加载动画；改写内容解析后同时展示配图与正文摘录、隔离独立改写要求输入、增加未解析链接直点确认时的自动解析保护并精简底栏无效入口；优化改写确认页窄桌面主按钮可达性、非识别类来源标题与快捷要求标签切换，并收敛热点借势 4 方向输出。",
+    "优化：调整改写来源、热点借势表单和创作操作的布局。改写确认页根据选择的输出类型显示对应去向。",
+    "优化：调整赛道筛选、素材列表、任务和设置页面的布局。文章开头助手并排展示正文和候选开头，可边选择边预览首段替换效果。",
+    "优化：重构账号矩阵「扫码添加」弹框体验：新增双窗口关系示意图、分平台 3 步动作清单、防误关窗提醒、8 秒慢启动权限提示与可按需打开的 3 标签「扫码添加操作说明」弹框；重复扫码已有账号时明确提示已复用并保留本地自定义名称。",
+    "优化：首页切换创作模式时，选中标记会滑动，改写来源栏和编辑区随之平滑调整。开启减少动态效果时直接切换。窄窗口下的热点借势补充要求输入框恢复完整宽度。",
+    "修复：Cookie 状态读取失败时可在原浮层重试，扫码登录成功后会刷新平台连接状态。",
+    "修复：修复创建新工作区时数据库迁移基线校验失败的问题。",
+    "修复：修复删图后草稿配图解析失败，以及导入期间切换账号、编辑正文或刷新页面时的误写和重复导入。图片缺失或保存结果待确认时保留原稿、推送设置与核对入口。",
+    "修复：修复本地文稿未带入正文、借势导入覆盖旧稿及视频识别和分镜优化覆盖手工修改的问题。首页采集沿用知识库登录与原任务重试，分镜支持编辑后重算时长，并修正英文窄屏的视频创作入口和 Excel 取消保存反馈。",
+    "修复：入库和排版前先保存最新修改。保存失败会保留编辑内容并提供重试。更换参考会替换前一条链接、附件和素材引用，热榜快选会保留榜单名称、热度与原始链接。",
+    "修复：批量润色部分失败时，先采用成功块后仍可继续未完成的块。重试和后续采用保留已保存的段落，刷新后可接着处理。",
+    "修复：按平台浏览时，空状态会提示尚未添加该平台的账号。按关键词、分组或状态筛选无结果时，显示对应的搜索提示。",
+    "修复：标题仍有风险时，检测和自动润色会显示实际结果。启动期间点击停止后，后台任务也会取消。自动润色保留文章及分块的技能设置。",
+    "修复：重新检测失败后重试会再次请求检测。检测历史可完整滚动和翻页，润色入口显示实际进度。批量检测可移除无法预览的文章并保留其他选择，采用保存失败时保留勾选并显示诊断编号。",
+    "修复：重新编辑拆解时会回填已保存的开头原文和标签，技能导出会以 Markdown 格式保存当前内容。",
+    "修复：防止浏览器重复领取同一发布批次。重试仅处理明确失败或待登录的平台，结果会区分已保存草稿和已打开编辑页。"
+  ],
+  "policy": {
+    "minimumSupportedVersion": "",
+    "allowSkip": true,
+    "remindAfterHours": 24,
+    "reason": ""
+  },
+  "supportedPlatforms": [
+    "macos/amd64",
+    "macos/arm64",
+    "windows/amd64",
+    "windows/arm64"
+  ],
+  "packages": {
+    "macos/arm64": {
+      "format": "dmg",
+      "fileName": "ContentWorkbench-v0.0.276-mac-arm64.dmg",
+      "url": "https://gitcode.com/wendao-ai/wendao-ai-updates/releases/download/v0.0.276/ContentWorkbench-v0.0.276-mac-arm64.dmg",
+      "size": 38349758,
+      "sha256": "afd8fe86f081fe7bb176a7f3b3cf217540b737e77224d45f046d06b9d15dfa03"
+    },
+    "macos/amd64": {
+      "format": "dmg",
+      "fileName": "ContentWorkbench-v0.0.276-mac-x64.dmg",
+      "url": "https://gitcode.com/wendao-ai/wendao-ai-updates/releases/download/v0.0.276/ContentWorkbench-v0.0.276-mac-x64.dmg",
+      "size": 43195689,
+      "sha256": "3cf760072ba480b073401113dd4ff61a095d055f3efcc932e42e728e58140411"
+    },
+    "windows/amd64": {
+      "format": "zip",
+      "fileName": "ContentWorkbench-v0.0.276-win-x64.zip",
+      "url": "https://gitcode.com/wendao-ai/wendao-ai-updates/releases/download/v0.0.276/ContentWorkbench-v0.0.276-win-x64.zip",
+      "size": 53757358,
+      "sha256": "f4fa31450433bbe19da23892dd139c5f57533bc0b6d311643e5432a560782e5f"
+    },
+    "windows/arm64": {
+      "format": "zip",
+      "fileName": "ContentWorkbench-v0.0.276-win-arm64.zip",
+      "url": "https://gitcode.com/wendao-ai/wendao-ai-updates/releases/download/v0.0.276/ContentWorkbench-v0.0.276-win-arm64.zip",
+      "size": 49933667,
+      "sha256": "06f5d520c99463b87c6b667d7a1a30b9f1be51e8054eda9b93140251aff36f70"
+    }
+  },
+  "installers": {
+    "windows/amd64": {
+      "format": "exe",
+      "fileName": "ContentWorkbench-v0.0.276-win-x64.exe",
+      "url": "https://gitcode.com/wendao-ai/wendao-ai-updates/releases/download/v0.0.276/ContentWorkbench-v0.0.276-win-x64.exe",
+      "size": 65848402,
+      "sha256": "1a8d79faf5c59616ae16207ed6750a065baf1ed7c841b1a61d377ccc07b4e52d"
+    },
+    "windows/arm64": {
+      "format": "exe",
+      "fileName": "ContentWorkbench-v0.0.276-win-arm64.exe",
+      "url": "https://gitcode.com/wendao-ai/wendao-ai-updates/releases/download/v0.0.276/ContentWorkbench-v0.0.276-win-arm64.exe",
+      "size": 61127177,
+      "sha256": "b4a4cb1a0f7ee1dcb0efa4acd8eac757a7f306764c07ac8de86dab87cd12a725"
+    }
+  },
+  "browserExtensions": {
+    "version": "0.1.9",
+    "minimumChromiumVersion": "116",
+    "packages": {
+      "chrome": {
+        "fileName": "wendao-ai-browser-ext-v0.1.9-chrome.zip",
+        "url": "https://gitcode.com/wendao-ai/wendao-ai-updates/releases/download/browser-extension-v0.1.9/wendao-ai-browser-ext-v0.1.9-chrome.zip",
+        "size": 572056,
+        "sha256": "ea22bc5819c7fef4336502de353eda01c8bf218f769e8670824c9121c58f48de"
+      },
+      "edge": {
+        "fileName": "wendao-ai-browser-ext-v0.1.9-edge.zip",
+        "url": "https://gitcode.com/wendao-ai/wendao-ai-updates/releases/download/browser-extension-v0.1.9/wendao-ai-browser-ext-v0.1.9-edge.zip",
+        "size": 572056,
+        "sha256": "ea22bc5819c7fef4336502de353eda01c8bf218f769e8670824c9121c58f48de"
+      }
+    }
+  }
+}
