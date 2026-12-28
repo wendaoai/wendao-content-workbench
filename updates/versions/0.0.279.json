@@ -19,8 +19,6 @@
     "reason": ""
   },
   "supportedPlatforms": [
-    "linux/amd64",
-    "linux/arm64",
     "macos/amd64",
     "macos/arm64",
     "windows/amd64",
@@ -54,20 +52,6 @@
       "url": "https://gitcode.com/wendao-ai/wendao-ai-updates/releases/download/v0.0.279/ContentWorkbench-v0.0.279-win-arm64.zip",
       "size": 50127492,
       "sha256": "ec3f00bb8a71d6f889f89118cc23f37b02b9416993dc7c53177dc9a9afe37361"
-    },
-    "linux/amd64": {
-      "format": "zip",
-      "fileName": "ContentWorkbench-v0.0.279-linux-x64.zip",
-      "url": "https://gitcode.com/wendao-ai/wendao-ai-updates/releases/download/v0.0.279/ContentWorkbench-v0.0.279-linux-x64.zip",
-      "size": 52594721,
-      "sha256": "f62729a20a0aebb8e8389c4161aa6b3e70b298509f3a80195e0e39d844cac422"
-    },
-    "linux/arm64": {
-      "format": "zip",
-      "fileName": "ContentWorkbench-v0.0.279-linux-arm64.zip",
-      "url": "https://gitcode.com/wendao-ai/wendao-ai-updates/releases/download/v0.0.279/ContentWorkbench-v0.0.279-linux-arm64.zip",
-      "size": 49388507,
-      "sha256": "8f3571900015282380dcfd677218e67b741e3b96825982d76df22468e1432eaf"
     }
   },
   "installers": {
