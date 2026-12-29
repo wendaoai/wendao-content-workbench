@@ -2,15 +2,13 @@
   "schemaVersion": 2,
   "product": "wendao-ai",
   "channel": "stable",
-  "version": "0.0.279",
-  "publishedAt": "2026-12-28T09:50:19Z",
+  "version": "0.0.280",
+  "publishedAt": "2026-12-29T16:18:18Z",
   "releaseNotes": [
-    "新增：公众号文章可以复用封面和正文静态配图，另存为同一作品下的独立多图消息草稿。推送时可填写纯文本配文，并按展示顺序上传和核对图片；未单独设置封面时使用首图。",
-    "新增：插件协议 v4 新增联网搜索源扩展（webSearchProviders），支持以独立插件包注册免 Key 公共搜索源并在「设置 → AI 服务 → 联网搜索」及首页写作中使用，同时提供 Parallel 搜索与 Keenable 搜索两个独立插件包构建脚本。",
-    "新增：文章排版新增双栏对比审稿台视图，支持在单一丝绒顶栏内快捷切换同步滚动、浅/深色阅读预览、左右模板互换与一键回顶，两栏采用无框标题式模板选择与清晰选用高亮，并在底栏展示当前将应用的排版摘要。",
-    "修复：修复从长文本创建或更新助手会话时，自动标题超过 100 字导致保存失败的问题。",
-    "修复：修复桌面启动时官方联网搜索体验可能尚未就绪的问题。搜索凭据不可用时，初稿进度和联网搜索设置会显示具体原因与恢复方式。润色保存后可直接在正文版本卡查看对比。订阅素材筛选的「全部来源」支持英文显示。",
-    "修复：修复爆款知识库转入文章工作区写作时开头未落实选定配方的问题：将选定配方提升为独立字段并明确开头骨架优先于段落节拍首拍，同时优化配方自动选配的同源优先与日常温情题材冲突过滤。"
+    "新增：公众号多图消息新增 3:4 可编辑设计稿，可从草稿推送面板直接进入设计画布，统一策划标题、配文和逐页内容。保存为多图草稿后，推送时会自动带入配文。",
+    "优化：公众号多图支持仅为封面调用生图模型，内页沿用封面的主色和明暗风格，文字、图形和配图均可继续编辑。没有可用原图时，可补一张概念插画。",
+    "优化：重排画布成品组，可从未保存提示直达相应页面。单张图片生成失败后，可以更换模型并重试该图片。",
+    "修复：修复公众号多图策划模式、矢量图层导入、画布保存冲突和生图网络异常恢复的问题。所选文字模型缺少图片理解能力时，界面会给出设置指引。"
   ],
   "policy": {
     "minimumSupportedVersion": "",
@@ -27,47 +25,47 @@
   "packages": {
     "macos/arm64": {
       "format": "dmg",
-      "fileName": "ContentWorkbench-v0.0.279-mac-arm64.dmg",
-      "url": "https://gitcode.com/wendao-ai/wendao-ai-updates/releases/download/v0.0.279/ContentWorkbench-v0.0.279-mac-arm64.dmg",
-      "size": 38497382,
-      "sha256": "e0ae8023b2b4dcdb8f0cd214e4ee3f01863fc23000a655b072505deb5ad6eb12"
+      "fileName": "ContentWorkbench-v0.0.280-mac-arm64.dmg",
+      "url": "https://gitcode.com/wendao-ai/wendao-ai-updates/releases/download/v0.0.280/ContentWorkbench-v0.0.280-mac-arm64.dmg",
+      "size": 38550682,
+      "sha256": "ab49e68e817d8c686a83de2bbf5f87094ea2a3e9fea61ef7c13192cedf59e594"
     },
     "macos/amd64": {
       "format": "dmg",
-      "fileName": "ContentWorkbench-v0.0.279-mac-x64.dmg",
-      "url": "https://gitcode.com/wendao-ai/wendao-ai-updates/releases/download/v0.0.279/ContentWorkbench-v0.0.279-mac-x64.dmg",
-      "size": 43335230,
-      "sha256": "ffc335455fa996517d506181e8811b1042e08dae5b9ca66a505e847527f3e25a"
+      "fileName": "ContentWorkbench-v0.0.280-mac-x64.dmg",
+      "url": "https://gitcode.com/wendao-ai/wendao-ai-updates/releases/download/v0.0.280/ContentWorkbench-v0.0.280-mac-x64.dmg",
+      "size": 43379230,
+      "sha256": "ad33a328de80a5ffe44e2e63d266661f4b236f6da350c8cf0ee4ebeb8c1974e9"
     },
     "windows/amd64": {
       "format": "zip",
-      "fileName": "ContentWorkbench-v0.0.279-win-x64.zip",
-      "url": "https://gitcode.com/wendao-ai/wendao-ai-updates/releases/download/v0.0.279/ContentWorkbench-v0.0.279-win-x64.zip",
-      "size": 53968463,
-      "sha256": "5b37e511e56daf90a448e30968bccbfed12e3ab2e1d802044e43fa2fe693ee1c"
+      "fileName": "ContentWorkbench-v0.0.280-win-x64.zip",
+      "url": "https://gitcode.com/wendao-ai/wendao-ai-updates/releases/download/v0.0.280/ContentWorkbench-v0.0.280-win-x64.zip",
+      "size": 54059662,
+      "sha256": "1244539c90ff6f232dad7be7ffe5b23e6d58e3cbcecc85be6cfbec7bb003c89d"
     },
     "windows/arm64": {
       "format": "zip",
-      "fileName": "ContentWorkbench-v0.0.279-win-arm64.zip",
-      "url": "https://gitcode.com/wendao-ai/wendao-ai-updates/releases/download/v0.0.279/ContentWorkbench-v0.0.279-win-arm64.zip",
-      "size": 50127492,
-      "sha256": "ec3f00bb8a71d6f889f89118cc23f37b02b9416993dc7c53177dc9a9afe37361"
+      "fileName": "ContentWorkbench-v0.0.280-win-arm64.zip",
+      "url": "https://gitcode.com/wendao-ai/wendao-ai-updates/releases/download/v0.0.280/ContentWorkbench-v0.0.280-win-arm64.zip",
+      "size": 50203454,
+      "sha256": "5375884a12906ca23d448c9e2118cc95e9c95b61b05b59e4b182c56cc709c4a0"
     }
   },
   "installers": {
     "windows/amd64": {
       "format": "exe",
-      "fileName": "ContentWorkbench-v0.0.279-win-x64.exe",
-      "url": "https://gitcode.com/wendao-ai/wendao-ai-updates/releases/download/v0.0.279/ContentWorkbench-v0.0.279-win-x64.exe",
-      "size": 66059507,
-      "sha256": "ae868fbb0f52d81635a1c3bcac0067aacf13061f911b991056fcd6756219a376"
+      "fileName": "ContentWorkbench-v0.0.280-win-x64.exe",
+      "url": "https://gitcode.com/wendao-ai/wendao-ai-updates/releases/download/v0.0.280/ContentWorkbench-v0.0.280-win-x64.exe",
+      "size": 66150706,
+      "sha256": "2db5c145f5be1f9c32fa3615f84df1a3efbe567bb2dc4cabb3e19e79d5a8e4d5"
     },
     "windows/arm64": {
       "format": "exe",
-      "fileName": "ContentWorkbench-v0.0.279-win-arm64.exe",
-      "url": "https://gitcode.com/wendao-ai/wendao-ai-updates/releases/download/v0.0.279/ContentWorkbench-v0.0.279-win-arm64.exe",
-      "size": 61321002,
-      "sha256": "09fc27d04256bff0ffe72e6e591c18911051d3bfaed290d9b7c7f9def16138a8"
+      "fileName": "ContentWorkbench-v0.0.280-win-arm64.exe",
+      "url": "https://gitcode.com/wendao-ai/wendao-ai-updates/releases/download/v0.0.280/ContentWorkbench-v0.0.280-win-arm64.exe",
+      "size": 61396964,
+      "sha256": "759ca6ca9df67b5da3927ea0e77f5f6497d04ab4a8d9d87a71cedb2e60ac8b50"
     }
   },
   "browserExtensions": {
