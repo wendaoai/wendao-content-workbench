@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 2,
+  "product": "wendao-ai",
+  "channel": "stable",
+  "version": "0.0.282",
+  "publishedAt": "2027-01-02T14:37:31Z",
+  "releaseNotes": [
+    "新增：公众号多图消息内置弹性版式扩充至 20 套（新增瑞士档案、双栏 VS、大数字账本、暗夜曲线面板、高反差铁律、三格行动收口、洞察演进矩阵、终端清单、双节点排期与对角金句等 S 级版式），支持封面吸色派生与相邻页防撞版；设计编辑器海报工具新增「切换版式」，保留未保存文案与封面配色一键重排。",
+    "新增：新增 5 套公众号多图图文混排模板并修复未固化模板预览样式与竖图溢出；多图策划并行生成「随手安利 / 极简速览 / 反差钩子」3 套短配文候选，支持发布弹窗一键切换且不覆盖自定义标题；发布弹窗接入统一文章级检测与去 AI 味、展示发布图片尺寸、自动清理标题 Markdown 前缀并新增超 1000 字非阻断预警。",
+    "新增：新增影视深度采编插件源码，支持查找影视选题与剧照，读取本地字幕时间轴，并用 FFmpeg 从本地视频提取静帧或 GIF。采编素材可保存到狐文素材库。",
+    "优化：公众号多图消息新增五种可编辑的文字内页模板。发布前可调整页序、选择封面、预览微信信息流并自查。推送草稿时显示上传进度，失败后可查看详情和重试。",
+    "优化：写作思路和开头配方保留原题的主体、做法与覆盖范围，并优先使用能直接支撑首段和次段的材料。联网超时或资料不足时，创作流程会显示相应状态。",
+    "优化：开源项目采编多图制作进度新增真实子阶段、逐页进度与耗时展示；热点雷达支持手动标记或取消「已发过」并提供「已发」筛选切换，同时优化素材预览缓存、采编交互与雷达筛选重置。",
+    "优化：当前画布或公众号发布页已显示任务结果时，任务中心减少重复的完成提醒。",
+    "优化：拆分并共享新闻雷达核心服务，新增 AI 新闻雷达插件并升级微信新闻雷达界面与信源展示；改进微信读书同步限流节奏、浏览器验证状态恢复及资料库作者冷却提示。",
+    "优化：调整开源选题和科技热点雷达，可查看信源状态、取消扫描并重试。采集失败时保留上次成功结果。制作工作区支持预览素材、调整图片顺序、选封面，并分别生成公众号文章和贴图组。",
+    "修复：微信读书进入冷却或等待验证时，正文采集保留在队列中并显示等待原因。公众号历史同步会继续处理尚未拉取的分页，避免提前显示全部历史已同步。",
+    "修复：插件页面按未安装、停用、入口缺失或打开失败显示对应操作，可就地安装、启用、重新导入或重试。开发模式支持从本机浏览器预览插件 ZIP，插件面板可取消指定的宿主请求。"
+  ],
+  "policy": {
+    "minimumSupportedVersion": "",
+    "allowSkip": true,
+    "remindAfterHours": 24,
+    "reason": ""
+  },
+  "supportedPlatforms": [
+    "macos/amd64",
+    "macos/arm64",
+    "windows/amd64",
+    "windows/arm64"
+  ],
+  "packages": {
+    "macos/arm64": {
+      "format": "dmg",
+      "fileName": "ContentWorkbench-v0.0.282-mac-arm64.dmg",
+      "url": "https://gitcode.com/wendao-ai/wendao-ai-updates/releases/download/v0.0.282/ContentWorkbench-v0.0.282-mac-arm64.dmg",
+      "size": 38848231,
+      "sha256": "140257a00257751f3d8218dced47ec2ec81feb2fe46feb697acac8cb3c78ddfa"
+    },
+    "macos/amd64": {
+      "format": "dmg",
+      "fileName": "ContentWorkbench-v0.0.282-mac-x64.dmg",
+      "url": "https://gitcode.com/wendao-ai/wendao-ai-updates/releases/download/v0.0.282/ContentWorkbench-v0.0.282-mac-x64.dmg",
+      "size": 43755171,
+      "sha256": "0f41fbcb4a30dbabd1320197867c34e197bf9c0e529cc9345bf281799f133930"
+    },
+    "windows/amd64": {
+      "format": "zip",
+      "fileName": "ContentWorkbench-v0.0.282-win-x64.zip",
+      "url": "https://gitcode.com/wendao-ai/wendao-ai-updates/releases/download/v0.0.282/ContentWorkbench-v0.0.282-win-x64.zip",
+      "size": 54531817,
+      "sha256": "8488c041510a8563db1d0a5d346d715fd01870e97bf0304a282559904b0d1144"
+    },
+    "windows/arm64": {
+      "format": "zip",
+      "fileName": "ContentWorkbench-v0.0.282-win-arm64.zip",
+      "url": "https://gitcode.com/wendao-ai/wendao-ai-updates/releases/download/v0.0.282/ContentWorkbench-v0.0.282-win-arm64.zip",
+      "size": 50637377,
+      "sha256": "6b6aac469dda9687f292e21a0b4efa1a881ce2e1681db2aee1136ecc8f1ec27a"
+    }
+  },
+  "installers": {
+    "windows/amd64": {
+      "format": "exe",
+      "fileName": "ContentWorkbench-v0.0.282-win-x64.exe",
+      "url": "https://gitcode.com/wendao-ai/wendao-ai-updates/releases/download/v0.0.282/ContentWorkbench-v0.0.282-win-x64.exe",
+      "size": 66622861,
+      "sha256": "c45a82380cf50ddd70da83b6031f22f6591ddae8537e0d340e5c554f35ecbfdd"
+    },
+    "windows/arm64": {
+      "format": "exe",
+      "fileName": "ContentWorkbench-v0.0.282-win-arm64.exe",
+      "url": "https://gitcode.com/wendao-ai/wendao-ai-updates/releases/download/v0.0.282/ContentWorkbench-v0.0.282-win-arm64.exe",
+      "size": 61830887,
+      "sha256": "47f32c2eec970b29b0129c6acd60df6f92f12122be04dc5749e59125d2715438"
+    }
+  },
+  "browserExtensions": {
+    "version": "0.1.9",
+    "minimumChromiumVersion": "116",
+    "packages": {
+      "chrome": {
+        "fileName": "wendao-ai-browser-ext-v0.1.9-chrome.zip",
+        "url": "https://gitcode.com/wendao-ai/wendao-ai-updates/releases/download/browser-extension-v0.1.9/wendao-ai-browser-ext-v0.1.9-chrome.zip",
+        "size": 572056,
+        "sha256": "ea22bc5819c7fef4336502de353eda01c8bf218f769e8670824c9121c58f48de"
+      },
+      "edge": {
+        "fileName": "wendao-ai-browser-ext-v0.1.9-edge.zip",
+        "url": "https://gitcode.com/wendao-ai/wendao-ai-updates/releases/download/browser-extension-v0.1.9/wendao-ai-browser-ext-v0.1.9-edge.zip",
+        "size": 572056,
+        "sha256": "ea22bc5819c7fef4336502de353eda01c8bf218f769e8670824c9121c58f48de"
+      }
+    }
+  }
+}
